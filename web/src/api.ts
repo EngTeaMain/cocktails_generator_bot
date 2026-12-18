@@ -15,26 +15,35 @@ export class ApiError extends Error {
 
 const DEV_AUTH_KEY = 'cocktails.devAuth';
 
-function authHeader(): string {
-  const initData = getWebApp()?.initData;
-  if (initData) return `tma ${initData}`;
-  // Локальная разработка/отладка вне Telegram: сервер примет tma-dev только при ALLOW_DEV_AUTH=1 или без BOT_TOKEN.
+function devAuthHeader(): string {
   const params = new URLSearchParams(window.location.search);
-  let dev = params.get('dev');
-  if (dev) {
+  let raw = params.get('dev');
+  if (raw) {
     try {
-      localStorage.setItem(DEV_AUTH_KEY, dev);
+      localStorage.setItem(DEV_AUTH_KEY, raw);
     } catch {
       /* ignore */
     }
   } else {
     try {
-      dev = localStorage.getItem(DEV_AUTH_KEY);
+      raw = localStorage.getItem(DEV_AUTH_KEY);
     } catch {
-      dev = null;
+      raw = null;
     }
   }
-  return `tma-dev ${dev ?? '1001:Аня'}`;
+  const value = raw ?? '1001:Аня';
+  const idx = value.indexOf(':');
+  const id = (idx === -1 ? value : value.slice(0, idx)).replace(/[^\d-]/g, '') || '1001';
+  const name = idx === -1 ? '' : value.slice(idx + 1).trim();
+  // Заголовки допускают только ISO-8859-1, поэтому имя кодируем в percent-encoding.
+  return `tma-dev ${id}${name ? `:${encodeURIComponent(name)}` : ''}`;
+}
+
+function authHeader(): string {
+  const initData = getWebApp()?.initData;
+  if (initData) return `tma ${initData}`;
+  // Локальная разработка/отладка вне Telegram: сервер примет tma-dev только при ALLOW_DEV_AUTH=1 или без BOT_TOKEN.
+  return devAuthHeader();
 }
 
 async function request<T>(path: string, init: { method?: string; body?: unknown } = {}): Promise<T> {

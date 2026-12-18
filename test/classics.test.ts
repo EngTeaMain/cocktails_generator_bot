@@ -35,6 +35,8 @@ describe('classics dataset', () => {
     expect(formatMeasure('1-2 dash')).toBe('1–2 дэша');
     expect(formatMeasure('Fill with')).toBe('до верха');
     expect(formatMeasure('Juice of 1/4')).toBe('сок 1/4 шт.');
+    expect(formatMeasure('3/4 bottle')).toBe('0,75 бутылки');
+    expect(formatMeasure('About 1 bottle')).toBe('1 бутылка');
     expect(formatMeasure(null)).toBe('по вкусу');
     expect(localizeIngredient('Vodka')).toBe('Водка');
     expect(localizeIngredient('Some Unknown Thing')).toBe('Some Unknown Thing');

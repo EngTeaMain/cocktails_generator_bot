@@ -129,12 +129,12 @@ export function localizeGlass(raw: string | null | undefined): { glass: GlassId;
     'whiskey sour glass': 'Бокал для виски сауэр', 'punch bowl': 'Пуншевая чаша',
     'champagne flute': 'Шампанский флюте', 'irish coffee cup': 'Бокал для айриш-кофе',
     'coffee mug': 'Кружка', 'hurricane glass': 'Харрикейн', 'margarita glass': 'Бокал для маргариты',
-    'margarita/coupette glass': 'Бокал купе', 'pint glass': 'Пинтa', 'beer pilsner': 'Пильзнер',
+    'margarita/coupette glass': 'Бокал купе', 'pint glass': 'Пинта', 'beer pilsner': 'Пильзнер',
     'pilsner glass': 'Пильзнер', 'pitcher': 'Кувшин', 'wine glass': 'Винный бокал',
     'white wine glass': 'Винный бокал', 'red wine glass': 'Винный бокал', 'cordial glass': 'Кордиал',
     'balloon glass': 'Снифтер', 'brandy snifter': 'Снифтер', 'jar': 'Банка', 'mason jar': 'Банка Мейсона',
     'pousse cafe glass': 'Бокал пуссе-кафе', 'copper mug': 'Медная кружка', 'beer glass': 'Пивной бокал',
-    'beer mug': 'Пивная кружка', 'coupe glass': 'Бокал купе',
+    'beer mug': 'Пивная кружка', 'coupe glass': 'Бокал купе', 'whiskey glass': 'Рокс', 'whisky glass': 'Рокс',
   };
   return { glass, glassLabel: ru[l] ?? (s || 'Бокал') };
 }
@@ -172,7 +172,7 @@ function roundMl(v: number): number {
 export function formatMeasure(raw: string | null | undefined): string {
   const original = (raw ?? '').trim();
   if (!original) return 'по вкусу';
-  let s = original.toLowerCase().replace(/\s+/g, ' ');
+  let s = original.toLowerCase().replace(/\s+/g, ' ').replace(/^about\s+/, '');
 
   if (/^(garnish|garnish with|garnish with)\b/.test(s)) return 'для украшения';
   if (/^(fill|top up|fill to top|top up with|top|full glass|fill to top with)\b/.test(s)) {
@@ -237,43 +237,54 @@ export function formatMeasure(raw: string | null | undefined): string {
       }
       if (/^splash/.test(unit)) return 'сплэш';
       if (/^pinch/.test(unit)) {
-        const n = Math.round(value);
-        return `${n} ${plural(n, 'щепотка', 'щепотки', 'щепоток')}`;
+        return `${formatQty(value)} ${plural(qtyForm(value), 'щепотка', 'щепотки', 'щепоток')}`;
       }
       if (/^slice/.test(unit)) {
-        const n = Math.round(value);
-        return `${n} ${plural(n, 'ломтик', 'ломтика', 'ломтиков')}`;
+        return `${formatQty(value)} ${plural(qtyForm(value), 'ломтик', 'ломтика', 'ломтиков')}`;
       }
       if (/^wedge/.test(unit)) {
-        const n = Math.round(value);
-        return `${n} ${plural(n, 'долька', 'дольки', 'долек')}`;
+        return `${formatQty(value)} ${plural(qtyForm(value), 'долька', 'дольки', 'долек')}`;
       }
       if (/^sprig/.test(unit)) {
-        const n = Math.round(value);
-        return `${n} ${plural(n, 'веточка', 'веточки', 'веточек')}`;
+        return `${formatQty(value)} ${plural(qtyForm(value), 'веточка', 'веточки', 'веточек')}`;
       }
       if (/^cube/.test(unit)) {
-        const n = Math.round(value);
-        return `${n} ${plural(n, 'кубик льда', 'кубика льда', 'кубиков льда')}`;
+        return `${formatQty(value)} ${plural(qtyForm(value), 'кубик льда', 'кубика льда', 'кубиков льда')}`;
       }
-      if (/^part/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'часть', 'части', 'частей')}`;
-      if (/^twist/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'цепочка цедры', 'цепочки цедры', 'цепочек цедры')}`;
-      if (/^peel/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'кусочек цедры', 'кусочка цедры', 'кусочков цедры')}`;
-      if (/^can/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'банка', 'банки', 'банок')}`;
-      if (/^bottle/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'бутылка', 'бутылки', 'бутылок')}`;
+      if (/^part/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'часть', 'части', 'частей')}`;
+      if (/^twist/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'цепочка цедры', 'цепочки цедры', 'цепочек цедры')}`;
+      if (/^peel/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'кусочек цедры', 'кусочка цедры', 'кусочков цедры')}`;
+      if (/^can/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'банка', 'банки', 'банок')}`;
+      if (/^bottle/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'бутылка', 'бутылки', 'бутылок')}`;
       if (/^whole/.test(unit)) return 'целый';
-      if (/^piece/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'кусочек', 'кусочка', 'кусочков')}`;
-      if (/^scoop/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'шарик', 'шарика', 'шариков')}`;
-      if (/^glass/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'стакан', 'стакана', 'стаканов')}`;
-      if (/^package/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'упаковка', 'упаковки', 'упаковок')}`;
-      if (/^handful/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'горсть', 'горсти', 'горстей')}`;
+      if (/^piece/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'кусочек', 'кусочка', 'кусочков')}`;
+      if (/^scoop/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'шарик', 'шарика', 'шариков')}`;
+      if (/^glass/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'стакан', 'стакана', 'стаканов')}`;
+      if (/^package/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'упаковка', 'упаковки', 'упаковок')}`;
+      if (/^handful/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'горсть', 'горсти', 'горстей')}`;
       if (/^long strip/.test(unit)) return 'длинная полоска цедры';
-      if (/^strip/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value), 'полоска', 'полоски', 'полосок')}`;
+      if (/^strip/.test(unit)) return `${formatQty(value)} ${plural(qtyForm(value), 'полоска', 'полоски', 'полосок')}`;
       if (/^bar spoon/.test(unit)) return `${formatQty(value)} ${plural(Math.round(value * 5), 'барная ложка', 'барные ложки', 'барных ложек')}`;
       if (/^shot|^jigger/.test(unit)) return `${roundMl(value * 45)} мл`;
       if (/^tablespoon|^tblsp|^tbsp/.test(unit)) return `${roundMl(value * 15)} мл`;
       if (/^teaspoon|^tsp/.test(unit)) return `${roundMl(value * 5)} мл`;
     }
+  }
+  const dropRange = /^(\d+)\s*[-–]\s*(\d+)\s+drops?$/.exec(s);
+  if (dropRange) return `${dropRange[1]}–${dropRange[2]} ${plural(Number(dropRange[2]), 'капля', 'капли', 'капель')}`;
+  const grams = /^(\d+(?:[.,]\d+)?|\d+\s*\/\s*\d+)\s*(gr|g|kg|г|кг)\b/.exec(s);
+  if (grams) {
+    const num = parseNumber(grams[1]!) ?? 0;
+    const isKg = /^(kg|кг)$/i.test(grams[2]!);
+    return `${Math.round(isKg ? num * 1000 : num)} г${/chop|crush/i.test(s) ? ' измельчённых' : ''}`;
+  }
+  const adj = /^(\d+)\s+(fresh|cracked|large|small)$/i.exec(s);
+  if (adj) {
+    const n = Number(adj[1]);
+    const kind = adj[2]!.toLowerCase();
+    if (kind === 'fresh') return `${n} ${plural(n, 'свежий', 'свежих', 'свежих')}`;
+    if (kind === 'cracked') return `${n} ${plural(n, 'дроблёный', 'дроблёных', 'дроблёных')}`;
+    return `${n} ${plural(n, kind === 'large' ? 'большой' : 'маленький', 'больших', 'больших')}`;
   }
   for (const [re, word] of MEASURE_WORDS) {
     if (re.test(s)) return word;
@@ -282,9 +293,14 @@ export function formatMeasure(raw: string | null | undefined): string {
   return original;
 }
 
+/** Для дробных количеств русский требует форму родительного падежа ед. ч. («0,75 бутылки»). */
+function qtyForm(value: number): number {
+  return Number.isInteger(value) ? value : 2;
+}
+
 function formatQty(v: number): string {
   if (Number.isInteger(v)) return String(v);
-  return v.toFixed(1).replace(/\.0$/, '').replace('.', ',');
+  return v.toFixed(2).replace(/0+$/, '').replace(/\.$/, '').replace('.', ',');
 }
 
 function convertUnit(value: number, unit: string): number | null {
@@ -305,6 +321,7 @@ function convertUnit(value: number, unit: string): number | null {
 
 const MEASURE_WORDS: Array<[RegExp, string]> = [
   [/^(dash)$/i, 'дэш'],
+  [/^(pinch)$/i, 'щепотка'],
   [/^(cubes?)$/i, 'кубики льда'],
   [/^(crushed)$/i, 'дроблёный лёд'],
   [/^(chilled)$/i, 'охлаждённый'],

@@ -45,6 +45,8 @@ export interface GeneratedRecipe extends Cocktail {
   abv: number;
 }
 
+export const MAX_VOTES = 3;
+
 export const METHOD_LABELS: Record<Method, string> = {
   shake: 'Шейк',
   stir: 'Стир',

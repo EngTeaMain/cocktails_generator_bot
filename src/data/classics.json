@@ -294,7 +294,7 @@
    },
    {
     "name": "Соус табаско",
-    "amount": "2-3 drops"
+    "amount": "2–3 капли"
    },
    {
     "name": "Лайм",
@@ -771,7 +771,7 @@
    },
    {
     "name": "Миндальный сироп оршад",
-    "amount": "0,5 часть"
+    "amount": "0,5 части"
    },
    {
     "name": "Апельсиновый сок",
@@ -1064,15 +1064,15 @@
   "ingredients": [
    {
     "name": "Калуа",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    },
    {
     "name": "Бейлис",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    },
    {
     "name": "Франжелико",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    }
   ],
   "method": "stir",
@@ -1508,7 +1508,7 @@
    },
    {
     "name": "Сахар",
-    "amount": "50 gr"
+    "amount": "50 г"
    },
    {
     "name": "Анис",
@@ -1840,7 +1840,7 @@
    },
    {
     "name": "Трипл сек",
-    "amount": "0,5 часть"
+    "amount": "0,5 части"
    },
    {
     "name": "Фрукты",
@@ -1874,7 +1874,7 @@
    },
    {
     "name": "Лимонад",
-    "amount": "0,5 банка"
+    "amount": "0,5 банки"
    },
    {
     "name": "Вода",
@@ -2724,7 +2724,7 @@
    },
    {
     "name": "Душистый перец",
-    "amount": "1 cracked"
+    "amount": "1 дроблёный"
    },
    {
     "name": "Корица",
@@ -3015,15 +3015,15 @@
   "ingredients": [
    {
     "name": "Водка",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    },
    {
     "name": "Виноградная газировка",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    },
    {
     "name": "Апельсиновый сок",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    },
    {
     "name": "Лёд",
@@ -3185,7 +3185,7 @@
    },
    {
     "name": "Лёд",
-    "amount": "0,5 стакан"
+    "amount": "0,5 стакана"
    }
   ],
   "method": "shake",
@@ -3488,7 +3488,7 @@
    },
    {
     "name": "Имбирный эль",
-    "amount": "About 1 bottle"
+    "amount": "1 бутылка"
    }
   ],
   "method": "build",
@@ -3802,7 +3802,7 @@
   ],
   "method": "build",
   "glass": "highball",
-  "glassLabel": "Пинтa"
+  "glassLabel": "Пинта"
  },
  {
   "id": "classic-16403",
@@ -4525,7 +4525,7 @@
   ],
   "method": "shake",
   "glass": "rocks",
-  "glassLabel": "Whiskey Glass"
+  "glassLabel": "Рокс"
  },
  {
   "id": "classic-11157",
@@ -4678,7 +4678,7 @@
    },
    {
     "name": "Полынь",
-    "amount": "1 Fresh"
+    "amount": "1 свежий"
    },
    {
     "name": "Лёд",
@@ -5040,7 +5040,7 @@
   "ingredients": [
    {
     "name": "Апельсин",
-    "amount": "3 large"
+    "amount": "3 больших"
    },
    {
     "name": "Водка",
@@ -5154,7 +5154,7 @@
   ],
   "method": "stir",
   "glass": "highball",
-  "glassLabel": "Пинтa"
+  "glassLabel": "Пинта"
  },
  {
   "id": "classic-11239",
@@ -5524,7 +5524,7 @@
   "ingredients": [
    {
     "name": "Клюква",
-    "amount": "1/2 kg chopped"
+    "amount": "500 г измельчённых"
    },
    {
     "name": "Сахар",
@@ -5711,7 +5711,7 @@
   ],
   "method": "build",
   "glass": "highball",
-  "glassLabel": "Пинтa"
+  "glassLabel": "Пинта"
  },
  {
   "id": "classic-14466",
@@ -5788,7 +5788,7 @@
    },
    {
     "name": "Перец",
-    "amount": "Pinch"
+    "amount": "щепотка"
    },
    {
     "name": "Лаванда",
@@ -6344,7 +6344,7 @@
   ],
   "method": "build",
   "glass": "highball",
-  "glassLabel": "Пинтa"
+  "glassLabel": "Пинта"
  },
  {
   "id": "classic-17252",
@@ -6737,15 +6737,15 @@
   "ingredients": [
    {
     "name": "Ром",
-    "amount": "0,2 стаканов"
+    "amount": "0,17 стакана"
    },
    {
     "name": "Кофе",
-    "amount": "0,2 стаканов"
+    "amount": "0,17 стакана"
    },
    {
     "name": "Вода",
-    "amount": "0,5 стакан"
+    "amount": "0,5 стакана"
    },
    {
     "name": "Взбитые сливки",
@@ -7094,7 +7094,7 @@
   "ingredients": [
    {
     "name": "Пиво",
-    "amount": "0,8 бутылка"
+    "amount": "0,75 бутылки"
    },
    {
     "name": "Амаретто",
@@ -7107,7 +7107,7 @@
   ],
   "method": "build",
   "glass": "highball",
-  "glassLabel": "Пинтa",
+  "glassLabel": "Пинта",
   "garnish": "Апельсиновая долька"
  },
  {
@@ -7143,7 +7143,7 @@
    },
    {
     "name": "Манго",
-    "amount": "1 Fresh"
+    "amount": "1 свежий"
    },
    {
     "name": "Мята",
@@ -7299,7 +7299,7 @@
   ],
   "method": "build",
   "glass": "highball",
-  "glassLabel": "Пинтa",
+  "glassLabel": "Пинта",
   "garnish": "Долька лайма"
  },
  {
@@ -7357,7 +7357,7 @@
   "ingredients": [
    {
     "name": "Мята",
-    "amount": "0,5 горсть"
+    "amount": "0,5 горсти"
    },
    {
     "name": "Лимонный сок",
@@ -7776,15 +7776,15 @@
    },
    {
     "name": "Лимон",
-    "amount": "1 large"
+    "amount": "1 большой"
    },
    {
     "name": "Апельсин",
-    "amount": "1 large"
+    "amount": "1 большой"
    },
    {
     "name": "Яблоко",
-    "amount": "1 large"
+    "amount": "1 большой"
    },
    {
     "name": "Бренди",
@@ -7878,7 +7878,7 @@
   "ingredients": [
    {
     "name": "Красное вино",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    },
    {
     "name": "Персиковый шнапс",
@@ -7886,11 +7886,11 @@
    },
    {
     "name": "Пепси",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    },
    {
     "name": "Апельсиновый сок",
-    "amount": "0,3 частей"
+    "amount": "0,33 части"
    }
   ],
   "method": "build",
@@ -7914,7 +7914,7 @@
   ],
   "method": "build",
   "glass": "highball",
-  "glassLabel": "Пинтa"
+  "glassLabel": "Пинта"
  },
  {
   "id": "classic-15789",
@@ -7936,7 +7936,7 @@
   ],
   "method": "build",
   "glass": "highball",
-  "glassLabel": "Пинтa"
+  "glassLabel": "Пинта"
  },
  {
   "id": "classic-15521",
@@ -8076,7 +8076,7 @@
    },
    {
     "name": "Соус табаско",
-    "amount": "About 8 drops"
+    "amount": "8 капель"
    }
   ],
   "method": "stir",
@@ -8094,7 +8094,7 @@
    },
    {
     "name": "Вишнёвый бренди",
-    "amount": "0,5 часть"
+    "amount": "0,5 части"
    },
    {
     "name": "Саузерн Комфорт",

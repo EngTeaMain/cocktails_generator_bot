@@ -2,12 +2,13 @@ import { randomBytes } from 'node:crypto';
 import { AppError } from '../core/errors.js';
 import { generateCocktail, type Rng } from '../core/generator.js';
 import type { Cocktail } from '../core/types.js';
+import { MAX_VOTES } from '../core/types.js';
 import { CLASSICS } from '../data/classics.js';
 
 export type Phase = 'spinning' | 'voting' | 'results';
 export type SpinMode = 'mix' | 'classic' | 'generated';
 export const SPIN_MODES: readonly SpinMode[] = ['mix', 'classic', 'generated'];
-export const MAX_VOTES = 3;
+export { MAX_VOTES };
 export const DEFAULT_TTL_MS = 12 * 60 * 60 * 1000;
 export const SESSION_ID_RE = /^[A-Za-z0-9_-]{4,32}$/;
 
