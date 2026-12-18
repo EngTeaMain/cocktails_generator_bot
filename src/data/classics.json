@@ -1,0 +1,8358 @@
+[
+ {
+  "id": "classic-11014",
+  "source": "classic",
+  "name": "Alexander",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Крем де какао",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сливки 10%",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Мускатный орех",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-15941",
+  "source": "classic",
+  "name": "Americano",
+  "ingredients": [
+   {
+    "name": "Кампари",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "цепочка цедры"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "цепочка цедры"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая цедра"
+ },
+ {
+  "id": "classic-11034",
+  "source": "classic",
+  "name": "Angel Face",
+  "ingredients": [
+   {
+    "name": "Абрикосовый бренди",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Яблочный бренди",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17180",
+  "source": "classic",
+  "name": "Aviation",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-15853",
+  "source": "classic",
+  "name": "B-52",
+  "ingredients": [
+   {
+    "name": "Бейлис",
+    "amount": "1/3"
+   },
+   {
+    "name": "Гран Марнье",
+    "amount": "1/3"
+   },
+   {
+    "name": "Калуа",
+    "amount": "1/4"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17183",
+  "source": "classic",
+  "name": "Bacardi Cocktail",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "55 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17209",
+  "source": "classic",
+  "name": "Barracuda",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Гальяно",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Просекко",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "coupe",
+  "glassLabel": "Бокал для маргариты",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17195",
+  "source": "classic",
+  "name": "Bellini",
+  "ingredients": [
+   {
+    "name": "Шампанское",
+    "amount": "180 мл"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте"
+ },
+ {
+  "id": "classic-16176",
+  "source": "classic",
+  "name": "Bellini Martini",
+  "ingredients": [
+   {
+    "name": "Лёд",
+    "amount": "8 кубиков льда"
+   },
+   {
+    "name": "Водка",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Персиковый нектар",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-17184",
+  "source": "classic",
+  "name": "Between The Sheets",
+  "ingredients": [
+   {
+    "name": "Бренди",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Светлый ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-11102",
+  "source": "classic",
+  "name": "Black Russian",
+  "ingredients": [
+   {
+    "name": "Кофейный ликёр",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс"
+ },
+ {
+  "id": "classic-11113",
+  "source": "classic",
+  "name": "Bloody Mary",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Томатный сок",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Вустерский соус",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Соус табаско",
+    "amount": "2-3 drops"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1 долька"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17210",
+  "source": "classic",
+  "name": "Bramble",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Крем де мюр",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-11202",
+  "source": "classic",
+  "name": "Caipirinha",
+  "ingredients": [
+   {
+    "name": "Сахар",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1"
+   },
+   {
+    "name": "Кашаса",
+    "amount": "75 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17185",
+  "source": "classic",
+  "name": "Casino",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "0 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "0 мл"
+   },
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-11227",
+  "source": "classic",
+  "name": "Champagne Cocktail",
+  "ingredients": [
+   {
+    "name": "Шампанское",
+    "amount": "охлаждённый"
+   },
+   {
+    "name": "Сахар",
+    "amount": "1 кусочек"
+   },
+   {
+    "name": "Биттер",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   },
+   {
+    "name": "Коньяк",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-17186",
+  "source": "classic",
+  "name": "Clover Club",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-17196",
+  "source": "classic",
+  "name": "Cosmopolitan",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Куантро",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "60 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11288",
+  "source": "classic",
+  "name": "Cuba Libre",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Кола",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17181",
+  "source": "classic",
+  "name": "Dirty Martini",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "70 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Рассол от оливок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "1 долька"
+   },
+   {
+    "name": "Оливка",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-11005",
+  "source": "classic",
+  "name": "Dry Martini",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Оливка",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17212",
+  "source": "classic",
+  "name": "Espresso Martini",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Калуа",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17213",
+  "source": "classic",
+  "name": "French Martini",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Малиновый ликёр",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-13971",
+  "source": "classic",
+  "name": "Irish Coffee",
+  "ingredients": [
+   {
+    "name": "Ирландский виски",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Взбитые сливки",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Бокал для айриш-кофе"
+ },
+ {
+  "id": "classic-11008",
+  "source": "classic",
+  "name": "Manhattan",
+  "ingredients": [
+   {
+    "name": "Красный вермут",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Бурбон",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "дэш"
+   },
+   {
+    "name": "Лёд",
+    "amount": "2 or 3"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-11728",
+  "source": "classic",
+  "name": "Martini",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Оливка",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17188",
+  "source": "classic",
+  "name": "Mary Pickford",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-11000",
+  "source": "classic",
+  "name": "Mojito",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "сок 1 шт."
+   },
+   {
+    "name": "Сахар",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Мята",
+    "amount": "2-4"
+   },
+   {
+    "name": "Содовая",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Веточка мяты"
+ },
+ {
+  "id": "classic-11009",
+  "source": "classic",
+  "name": "Moscow Mule",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Имбирный эль",
+    "amount": "240 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Медная кружка",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17191",
+  "source": "classic",
+  "name": "Planter's Punch",
+  "ingredients": [
+   {
+    "name": "Тёмный ром",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Миндальный сироп оршад",
+    "amount": "0,5 часть"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "2 части"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-15423",
+  "source": "classic",
+  "name": "110 in the shade",
+  "ingredients": [
+   {
+    "name": "Лагер",
+    "amount": "480 мл"
+   },
+   {
+    "name": "Текила",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пивной бокал"
+ },
+ {
+  "id": "classic-15346",
+  "source": "classic",
+  "name": "155 Belmont",
+  "ingredients": [
+   {
+    "name": "Тёмный ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Светлый ром",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "blend",
+  "glass": "rocks",
+  "glassLabel": "Винный бокал",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17060",
+  "source": "classic",
+  "name": "24k nightmare",
+  "ingredients": [
+   {
+    "name": "Гольдшлягер",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Егермейстер",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Румпл Минц",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-15288",
+  "source": "classic",
+  "name": "252",
+  "ingredients": [
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Вайлд Тёрки",
+    "amount": "25 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-13899",
+  "source": "classic",
+  "name": "3 Wise Men",
+  "ingredients": [
+   {
+    "name": "Джек Дэниелс",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Джонни Уокер",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Джим Бим",
+    "amount": "10 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-15300",
+  "source": "classic",
+  "name": "3-Mile Long Island Iced Tea",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Светлый ром",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Текила",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Кола",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "1–2 дэша"
+   },
+   {
+    "name": "Биттер",
+    "amount": "1 долька"
+   },
+   {
+    "name": "Лимон",
+    "amount": "для украшения"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-13581",
+  "source": "classic",
+  "name": "410 Gone",
+  "ingredients": [
+   {
+    "name": "Персиковая водка",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Кола",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-14598",
+  "source": "classic",
+  "name": "50/50",
+  "ingredients": [
+   {
+    "name": "Ванильная водка",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Гран Марнье",
+    "amount": "сплэш"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17105",
+  "source": "classic",
+  "name": "501 Blue",
+  "ingredients": [
+   {
+    "name": "Блю кюрасао",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Черничный шнапс",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Водка",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Кислый микс",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Лимонад 7-Up",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-14029",
+  "source": "classic",
+  "name": "57 Chevy with a White License Plate",
+  "ingredients": [
+   {
+    "name": "Крем де какао",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-13940",
+  "source": "classic",
+  "name": "69 Special",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонад 7-Up",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "25 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-14229",
+  "source": "classic",
+  "name": "747",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "0,3 частей"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "0,3 частей"
+   },
+   {
+    "name": "Франжелико",
+    "amount": "0,3 частей"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-178318",
+  "source": "classic",
+  "name": "747 Drink",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Сладкий сок лайма",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Спрайт",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-16108",
+  "source": "classic",
+  "name": "9 1/2 Weeks",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют Цитрон",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Апельсиновый кюрасао",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Клубничный ликёр",
+    "amount": "сплэш"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-15200",
+  "source": "classic",
+  "name": "A Day at the Beach",
+  "ingredients": [
+   {
+    "name": "Кокосовый ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17831",
+  "source": "classic",
+  "name": "A Furlong Too Late",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Имбирное пиво",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-16943",
+  "source": "classic",
+  "name": "A Gilligan's Island",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "90 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-15675",
+  "source": "classic",
+  "name": "A midsummernight dream",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Киршвассер",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Клубничный ликёр",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Клубника",
+    "amount": "5"
+   },
+   {
+    "name": "Швепс",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "blend",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-17832",
+  "source": "classic",
+  "name": "A Night In Old Mandalay",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Выдержанный ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Имбирный эль",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-14564",
+  "source": "classic",
+  "name": "A Splash of Nash",
+  "ingredients": [
+   {
+    "name": "Клюквенный морс",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Крем де банан",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-17005",
+  "source": "classic",
+  "name": "A True Amaretto Sour",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Лёд",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-17833",
+  "source": "classic",
+  "name": "A. J.",
+  "ingredients": [
+   {
+    "name": "Эпплджек",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Грейпфрутовый сок",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-14560",
+  "source": "classic",
+  "name": "A.D.M. (After Dinner Mint)",
+  "ingredients": [
+   {
+    "name": "Белый крем де мент",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Саузерн Комфорт",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Горячий шоколад",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для айриш-кофе"
+ },
+ {
+  "id": "classic-17222",
+  "source": "classic",
+  "name": "A1",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "80 мл"
+   },
+   {
+    "name": "Гран Марнье",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-17834",
+  "source": "classic",
+  "name": "Abbey Cocktail",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "сок 1/4 шт."
+   },
+   {
+    "name": "Вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17223",
+  "source": "classic",
+  "name": "Abbey Martini",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "3 дэша"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-13501",
+  "source": "classic",
+  "name": "ABC",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "1/3"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "1/3"
+   },
+   {
+    "name": "Коньяк",
+    "amount": "1/3"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17835",
+  "source": "classic",
+  "name": "Abilene",
+  "ingredients": [
+   {
+    "name": "Тёмный ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Персиковый нектар",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "90 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-12790",
+  "source": "classic",
+  "name": "Absinthe #2",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Сахар",
+    "amount": "50 gr"
+   },
+   {
+    "name": "Анис",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Корень солодки",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Полынь",
+    "amount": "1"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Банка"
+ },
+ {
+  "id": "classic-14360",
+  "source": "classic",
+  "name": "Absolut Sex",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют Курант",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Спрайт",
+    "amount": "сплэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс"
+ },
+ {
+  "id": "classic-15597",
+  "source": "classic",
+  "name": "Absolut Stress #2",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Кокосовый ликёр",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-14107",
+  "source": "classic",
+  "name": "Absolut Summertime",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют Цитрон",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Спрайт",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "1 ломтик"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-15024",
+  "source": "classic",
+  "name": "Absolutely Cranberry Smash",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Имбирный эль",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "Add"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17224",
+  "source": "classic",
+  "name": "Absolutely Fabulous",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Шампанское",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте"
+ },
+ {
+  "id": "classic-16134",
+  "source": "classic",
+  "name": "Absolutly Screwed Up",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют Цитрон",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Имбирный эль",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17836",
+  "source": "classic",
+  "name": "Acapulco",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1"
+   },
+   {
+    "name": "Мята",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Веточка мяты"
+ },
+ {
+  "id": "classic-17225",
+  "source": "classic",
+  "name": "Ace",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Жирные сливки",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Молоко",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1/2 Fresh"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Мартини"
+ },
+ {
+  "id": "classic-14610",
+  "source": "classic",
+  "name": "ACID",
+  "ingredients": [
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Вайлд Тёрки",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17837",
+  "source": "classic",
+  "name": "Adam",
+  "ingredients": [
+   {
+    "name": "Тёмный ром",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-17226",
+  "source": "classic",
+  "name": "Adam & Eve",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Коньяк",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Крем де кассис",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Свежий лимонный сок",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-16333",
+  "source": "classic",
+  "name": "Adam Bomb",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Водка",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Текила",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "0,5 часть"
+   },
+   {
+    "name": "Фрукты",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Лёд",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Соль",
+    "amount": "945 мл"
+   },
+   {
+    "name": "Фруктовый сок",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "blend",
+  "glass": "coupe",
+  "glassLabel": "Бокал купе"
+ },
+ {
+  "id": "classic-15567",
+  "source": "classic",
+  "name": "Adam Sunrise",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "1/2"
+   },
+   {
+    "name": "Лимонад",
+    "amount": "0,5 банка"
+   },
+   {
+    "name": "Вода",
+    "amount": "1/2"
+   },
+   {
+    "name": "Сахар",
+    "amount": "50 мл"
+   }
+  ],
+  "method": "blend",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-17227",
+  "source": "classic",
+  "name": "Addington",
+  "ingredients": [
+   {
+    "name": "Красный вермут",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17228",
+  "source": "classic",
+  "name": "Addison",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "70 мл"
+   },
+   {
+    "name": "Вермут",
+    "amount": "70 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Мартини"
+ },
+ {
+  "id": "classic-14272",
+  "source": "classic",
+  "name": "Addison Special",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17229",
+  "source": "classic",
+  "name": "Adios Amigos Cocktail",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Коньяк",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Свежий сок лайма",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "25 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Мартини"
+ },
+ {
+  "id": "classic-17838",
+  "source": "classic",
+  "name": "Adonis Cocktail",
+  "ingredients": [
+   {
+    "name": "Красный вермут",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Херес",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17839",
+  "source": "classic",
+  "name": "Affair",
+  "ingredients": [
+   {
+    "name": "Клубничный шнапс",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17840",
+  "source": "classic",
+  "name": "Affinity",
+  "ingredients": [
+   {
+    "name": "Шотландский виски",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "2 дэша"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11010",
+  "source": "classic",
+  "name": "After Dinner Cocktail",
+  "ingredients": [
+   {
+    "name": "Абрикосовый бренди",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "сок 1 шт."
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-13807",
+  "source": "classic",
+  "name": "After Five",
+  "ingredients": [
+   {
+    "name": "Мятный шнапс",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Калуа",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-15182",
+  "source": "classic",
+  "name": "After sex",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Крем де банан",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-11011",
+  "source": "classic",
+  "name": "After Supper Cocktail",
+  "ingredients": [
+   {
+    "name": "Трипл сек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Абрикосовый бренди",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-13162",
+  "source": "classic",
+  "name": "Afternoon",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Франжелико",
+    "amount": "1 1/2"
+   },
+   {
+    "name": "Кофе",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Сливки",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-11012",
+  "source": "classic",
+  "name": "Alabama Slammer",
+  "ingredients": [
+   {
+    "name": "Саузерн Комфорт",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Терновый джин",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-11013",
+  "source": "classic",
+  "name": "Alaska Cocktail",
+  "ingredients": [
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Жёлтый Шартрез",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "цепочка цедры"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-11019",
+  "source": "classic",
+  "name": "Alfie Cocktail",
+  "ingredients": [
+   {
+    "name": "Лимонная водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11020",
+  "source": "classic",
+  "name": "Algonquin",
+  "ingredients": [
+   {
+    "name": "Купажированный виски",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17094",
+  "source": "classic",
+  "name": "Alice in Wonderland",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Гран Марнье",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Саузерн Комфорт",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-11021",
+  "source": "classic",
+  "name": "Allegheny",
+  "ingredients": [
+   {
+    "name": "Сухой вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Бурбон",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ежевичный бренди",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-11022",
+  "source": "classic",
+  "name": "Allies Cocktail",
+  "ingredients": [
+   {
+    "name": "Сухой вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Кюммель",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11023",
+  "source": "classic",
+  "name": "Almeria",
+  "ingredients": [
+   {
+    "name": "Тёмный ром",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Калуа",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-16082",
+  "source": "classic",
+  "name": "Almond Chocolate Coffee",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Тёмный крем де какао",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "240 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-11024",
+  "source": "classic",
+  "name": "Almond Joy",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Крем де какао",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сливки 10%",
+    "amount": "60 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11025",
+  "source": "classic",
+  "name": "Amaretto And Cream",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Сливки 10%",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-178321",
+  "source": "classic",
+  "name": "Amaretto fizz",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Белое вино",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "для украшения"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая цедра"
+ },
+ {
+  "id": "classic-12792",
+  "source": "classic",
+  "name": "Amaretto Liqueur",
+  "ingredients": [
+   {
+    "name": "Сахар",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "180 мл"
+   },
+   {
+    "name": "Абрикос",
+    "amount": "2"
+   },
+   {
+    "name": "Миндальная эссенция",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Зерновой спирт",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Бренди",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Пищевой краситель",
+    "amount": "3 капли"
+   },
+   {
+    "name": "Глицерин",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-11026",
+  "source": "classic",
+  "name": "Amaretto Mist",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11027",
+  "source": "classic",
+  "name": "Amaretto Rose",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-15194",
+  "source": "classic",
+  "name": "Amaretto Shake",
+  "ingredients": [
+   {
+    "name": "Шоколадное мороженое",
+    "amount": "2 шарика"
+   },
+   {
+    "name": "Бренди",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "60 мл"
+   }
+  ],
+  "method": "blend",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-13731",
+  "source": "classic",
+  "name": "Amaretto Sour",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Кислый микс",
+    "amount": "90 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-11028",
+  "source": "classic",
+  "name": "Amaretto Stinger",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Белый крем де мент",
+    "amount": "25 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-14578",
+  "source": "classic",
+  "name": "Amaretto Sunrise",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17168",
+  "source": "classic",
+  "name": "Amaretto Sunset",
+  "ingredients": [
+   {
+    "name": "Трипл сек",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "135 мл"
+   },
+   {
+    "name": "Сидр",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "120 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-16202",
+  "source": "classic",
+  "name": "Amaretto Sweet & Sour",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "blend",
+  "glass": "coupe",
+  "glassLabel": "Бокал купе"
+ },
+ {
+  "id": "classic-11029",
+  "source": "classic",
+  "name": "Amaretto Tea",
+  "ingredients": [
+   {
+    "name": "Чай",
+    "amount": "180 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Взбитые сливки",
+    "amount": "охлаждённый"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Бокал пуссе-кафе"
+ },
+ {
+  "id": "classic-12794",
+  "source": "classic",
+  "name": "Angelica Liqueur",
+  "ingredients": [
+   {
+    "name": "Корень дягиля",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Миндаль",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Душистый перец",
+    "amount": "1 cracked"
+   },
+   {
+    "name": "Корица",
+    "amount": "1 one-inch"
+   },
+   {
+    "name": "Анис",
+    "amount": "3-6 crushed"
+   },
+   {
+    "name": "Кориандр",
+    "amount": "0 мл"
+   },
+   {
+    "name": "Листья майорана",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "360 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Пищевой краситель",
+    "amount": "1 капля"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-178325",
+  "source": "classic",
+  "name": "Aperol Spritz",
+  "ingredients": [
+   {
+    "name": "Апероль",
+    "amount": "100 мл"
+   },
+   {
+    "name": "Просекко",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Винный бокал"
+ },
+ {
+  "id": "classic-16289",
+  "source": "classic",
+  "name": "Apple Grande",
+  "ingredients": [
+   {
+    "name": "Текила",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Яблочный сидр",
+    "amount": "360 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша"
+ },
+ {
+  "id": "classic-178353",
+  "source": "classic",
+  "name": "Apple Highball",
+  "ingredients": [
+   {
+    "name": "Лайм",
+    "amount": "измельчённый"
+   },
+   {
+    "name": "Яблочный шнапс",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Коньяк",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Имбирь",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-13683",
+  "source": "classic",
+  "name": "Apple Slammer",
+  "ingredients": [
+   {
+    "name": "Лимонад 7-Up",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Яблочный шнапс",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-11046",
+  "source": "classic",
+  "name": "Applecar",
+  "ingredients": [
+   {
+    "name": "Эпплджек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-16311",
+  "source": "classic",
+  "name": "Applejack",
+  "ingredients": [
+   {
+    "name": "Джек Дэниелс",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Кислый микс",
+    "amount": "60 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11050",
+  "source": "classic",
+  "name": "Apricot Lady",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Абрикосовый бренди",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-15849",
+  "source": "classic",
+  "name": "Apricot punch",
+  "ingredients": [
+   {
+    "name": "Абрикосовый бренди",
+    "amount": "945 мл"
+   },
+   {
+    "name": "Шампанское",
+    "amount": "3000 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Лимонад 7-Up",
+    "amount": "4000 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "1895 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-178319",
+  "source": "classic",
+  "name": "Aquamarine",
+  "ingredients": [
+   {
+    "name": "Ипнотик",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Банановый ликёр",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Мартини"
+ },
+ {
+  "id": "classic-11052",
+  "source": "classic",
+  "name": "Archbishop",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Вино",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Бенедиктин",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-14622",
+  "source": "classic",
+  "name": "Arctic Fish",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "0,3 частей"
+   },
+   {
+    "name": "Виноградная газировка",
+    "amount": "0,3 частей"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "0,3 частей"
+   },
+   {
+    "name": "Лёд",
+    "amount": "lots"
+   },
+   {
+    "name": "Конфеты",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Пильзнер",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17118",
+  "source": "classic",
+  "name": "Arctic Mouthwash",
+  "ingredients": [
+   {
+    "name": "Мауи",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Маунтин Дью",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "кубики льда"
+   }
+  ],
+  "method": "blend",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11053",
+  "source": "classic",
+  "name": "Arise My Love",
+  "ingredients": [
+   {
+    "name": "Шампанское",
+    "amount": "охлаждённый"
+   },
+   {
+    "name": "Зелёный крем де мент",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте"
+ },
+ {
+  "id": "classic-16354",
+  "source": "classic",
+  "name": "Arizona Antifreeze",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "10 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-14584",
+  "source": "classic",
+  "name": "Arizona Stingers",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Холодный чай",
+    "amount": "360 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "hurricane",
+  "glassLabel": "Харрикейн"
+ },
+ {
+  "id": "classic-17074",
+  "source": "classic",
+  "name": "Arizona Twister",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ром Малибу",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Золотая текила",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "сплэш"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "сплэш"
+   },
+   {
+    "name": "Кокосовые сливки",
+    "amount": "сплэш"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Лёд",
+    "amount": "дроблёный лёд"
+   },
+   {
+    "name": "Ананас",
+    "amount": "1 долька"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Харрикейн",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17066",
+  "source": "classic",
+  "name": "Army special",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Кордиал из лайма",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "0,5 стакан"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11054",
+  "source": "classic",
+  "name": "Arthur Tompkins",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Гран Марнье",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-11055",
+  "source": "classic",
+  "name": "Artillery",
+  "ingredients": [
+   {
+    "name": "Красный вермут",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Биттер",
+    "amount": "2 дэша"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-12870",
+  "source": "classic",
+  "name": "Artillery Punch",
+  "ingredients": [
+   {
+    "name": "Чай",
+    "amount": "945 мл"
+   },
+   {
+    "name": "Ржаной виски",
+    "amount": "945 мл"
+   },
+   {
+    "name": "Красное вино",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Ром",
+    "amount": "475 мл"
+   },
+   {
+    "name": "Бренди",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Бенедиктин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "475 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "235 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-13938",
+  "source": "classic",
+  "name": "AT&T",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Тоник",
+    "amount": "120 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-13423",
+  "source": "classic",
+  "name": "Atlantic Sun",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Саузерн Комфорт",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Сироп маракуйи",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-13086",
+  "source": "classic",
+  "name": "Atomic Lokade",
+  "ingredients": [
+   {
+    "name": "Лимонад",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Лёд",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-17020",
+  "source": "classic",
+  "name": "Auburn Headbanger",
+  "ingredients": [
+   {
+    "name": "Егермейстер",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Гольдшлягер",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-12756",
+  "source": "classic",
+  "name": "Autodafé",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Содовая",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-178337",
+  "source": "classic",
+  "name": "Autumn Garibaldi",
+  "ingredients": [
+   {
+    "name": "Кампари",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Имбирное пиво",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "для украшения"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Кордиал",
+  "garnish": "Апельсиновая цедра"
+ },
+ {
+  "id": "classic-15266",
+  "source": "classic",
+  "name": "Avalon",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "3 части"
+   },
+   {
+    "name": "Пизанг Амбон",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Яблочный сок",
+    "amount": "6 частей"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "1,5 части"
+   },
+   {
+    "name": "Лимонад",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-14364",
+  "source": "classic",
+  "name": "Aztec Punch",
+  "ingredients": [
+   {
+    "name": "Лимонад",
+    "amount": "1 банка"
+   },
+   {
+    "name": "Водка",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Ром",
+    "amount": "210 мл"
+   },
+   {
+    "name": "Имбирный эль",
+    "amount": "About 1 bottle"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша"
+ },
+ {
+  "id": "classic-13332",
+  "source": "classic",
+  "name": "B-53",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Самбука",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Гран Марнье",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-17079",
+  "source": "classic",
+  "name": "Baby Guinness",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17267",
+  "source": "classic",
+  "name": "Bahama Mama",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "3 части"
+   },
+   {
+    "name": "Тёмный ром",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Банановый ликёр",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "2 части"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "2 части"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-11060",
+  "source": "classic",
+  "name": "Balmoral",
+  "ingredients": [
+   {
+    "name": "Шотландский виски",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Биттер",
+    "amount": "2 дэша"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-178320",
+  "source": "classic",
+  "name": "Banana Cream Pi",
+  "ingredients": [
+   {
+    "name": "Ром Малибу",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Банановый ликёр",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "до верха"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Винный бокал"
+ },
+ {
+  "id": "classic-11064",
+  "source": "classic",
+  "name": "Banana Daiquiri",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Банан",
+    "amount": "1"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-178317",
+  "source": "classic",
+  "name": "Bee's Knees",
+  "ingredients": [
+   {
+    "name": "Золотой ром",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "90 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Мартини",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11084",
+  "source": "classic",
+  "name": "Bermuda Highball",
+  "ingredients": [
+   {
+    "name": "Бренди",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Газированная вода",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-12876",
+  "source": "classic",
+  "name": "Berry Deadly",
+  "ingredients": [
+   {
+    "name": "Эверклер (спирт)",
+    "amount": "945 мл"
+   },
+   {
+    "name": "Вино",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "1895 мл"
+   },
+   {
+    "name": "Напиток Kool-Aid",
+    "amount": "3785 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-13222",
+  "source": "classic",
+  "name": "Big Red",
+  "ingredients": [
+   {
+    "name": "Айриш крим",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Гольдшлягер",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17254",
+  "source": "classic",
+  "name": "Bijou",
+  "ingredients": [
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Зелёный Шартрез",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-13282",
+  "source": "classic",
+  "name": "Black & Tan",
+  "ingredients": [
+   {
+    "name": "Эль",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Гиннесс",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пинтa"
+ },
+ {
+  "id": "classic-16403",
+  "source": "classic",
+  "name": "Black and Brown",
+  "ingredients": [
+   {
+    "name": "Гиннесс",
+    "amount": "1/2"
+   },
+   {
+    "name": "Рутбир",
+    "amount": "1/2"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пильзнер"
+ },
+ {
+  "id": "classic-11106",
+  "source": "classic",
+  "name": "Blackthorn",
+  "ingredients": [
+   {
+    "name": "Красный вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Терновый джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-11112",
+  "source": "classic",
+  "name": "Bloody Maria",
+  "ingredients": [
+   {
+    "name": "Текила",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Томатный сок",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Соус табаско",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Сельдерейная соль",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Лимон",
+    "amount": "1 ломтик"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178312",
+  "source": "classic",
+  "name": "Bloody Punch",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "450 мл"
+   },
+   {
+    "name": "Клубника",
+    "amount": "720 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Лимонад",
+    "amount": "360 мл"
+   },
+   {
+    "name": "Изюм",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Голубика",
+    "amount": "240 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17268",
+  "source": "classic",
+  "name": "Blue Hurricane",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "4 части"
+   },
+   {
+    "name": "Тёмный ром",
+    "amount": "2 части"
+   },
+   {
+    "name": "Пассоа",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "6 частей"
+   },
+   {
+    "name": "Лёд",
+    "amount": "кубики льда"
+   }
+  ],
+  "method": "blend",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-11117",
+  "source": "classic",
+  "name": "Blue Lagoon",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонад",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Вишня",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-11118",
+  "source": "classic",
+  "name": "Blue Margarita",
+  "ingredients": [
+   {
+    "name": "Текила",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Соль",
+    "amount": "измельчённый"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11119",
+  "source": "classic",
+  "name": "Blue Mountain",
+  "ingredients": [
+   {
+    "name": "Выдержанный ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Тиа Мария",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178336",
+  "source": "classic",
+  "name": "Blueberry Mojito",
+  "ingredients": [
+   {
+    "name": "Тёмный ром",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "дэш"
+   },
+   {
+    "name": "Голубика",
+    "amount": "целый"
+   },
+   {
+    "name": "Лимонад",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11120",
+  "source": "classic",
+  "name": "Bluebird",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Биттер",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-13395",
+  "source": "classic",
+  "name": "Bob Marley",
+  "ingredients": [
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Егермейстер",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Гольдшлягер",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-11121",
+  "source": "classic",
+  "name": "Bobby Burns Cocktail",
+  "ingredients": [
+   {
+    "name": "Красный вермут",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Шотландский виски",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Бенедиктин",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-17242",
+  "source": "classic",
+  "name": "Bombay Cassis",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Крем де кассис",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Свежий сок лайма",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Имбирное пиво",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1"
+   },
+   {
+    "name": "Имбирь",
+    "amount": "длинная полоска цедры"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Снифтер",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11124",
+  "source": "classic",
+  "name": "Boomerang",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Биттер",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-11128",
+  "source": "classic",
+  "name": "Boston Sidecar",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Бренди",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "сок 1/2 шт."
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11129",
+  "source": "classic",
+  "name": "Boston Sour",
+  "ingredients": [
+   {
+    "name": "Купажированный виски",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Сахарная пудра",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1"
+   },
+   {
+    "name": "Вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "blend",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-17251",
+  "source": "classic",
+  "name": "Boulevardier",
+  "ingredients": [
+   {
+    "name": "Кампари",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ржаной виски",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Мартини",
+  "garnish": "Апельсиновая цедра"
+ },
+ {
+  "id": "classic-178331",
+  "source": "classic",
+  "name": "Bounty Hunter",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Кокосовый ликёр",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Голубика",
+    "amount": "для украшения"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "дэш"
+   },
+   {
+    "name": "Просекко",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "coupe",
+  "glassLabel": "Бокал для маргариты"
+ },
+ {
+  "id": "classic-11146",
+  "source": "classic",
+  "name": "Bourbon Sling",
+  "ingredients": [
+   {
+    "name": "Сахар",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Бурбон",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 цепочка цедры"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-11147",
+  "source": "classic",
+  "name": "Bourbon Sour",
+  "ingredients": [
+   {
+    "name": "Бурбон",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "1"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-11149",
+  "source": "classic",
+  "name": "Boxcar",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178372",
+  "source": "classic",
+  "name": "Boyarsky",
+  "ingredients": [
+   {
+    "name": "Гренадин",
+    "amount": "70 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "70 мл"
+   },
+   {
+    "name": "Соус табаско",
+    "amount": "5 капель"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17120",
+  "source": "classic",
+  "name": "Brain Fart",
+  "ingredients": [
+   {
+    "name": "Эверклер (спирт)",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Маунтин Дью",
+    "amount": "2000 мл"
+   },
+   {
+    "name": "Напиток Surge",
+    "amount": "2000 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "1 small bottle"
+   },
+   {
+    "name": "Ром",
+    "amount": "475 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-13405",
+  "source": "classic",
+  "name": "Brainteaser",
+  "ingredients": [
+   {
+    "name": "Самбука",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Айриш крим",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Адвокат",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-11016",
+  "source": "classic",
+  "name": "Brandy Alexander",
+  "ingredients": [
+   {
+    "name": "Бренди",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Крем де какао",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Сливки 10%",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Мускатный орех",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Whiskey Glass"
+ },
+ {
+  "id": "classic-11157",
+  "source": "classic",
+  "name": "Brandy Cobbler",
+  "ingredients": [
+   {
+    "name": "Сахар",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "1"
+   },
+   {
+    "name": "Бренди",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-11164",
+  "source": "classic",
+  "name": "Brandy Flip",
+  "ingredients": [
+   {
+    "name": "Бренди",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Яйцо",
+    "amount": "целый"
+   },
+   {
+    "name": "Сахар",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Сливки 10%",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Мускатный орех",
+    "amount": "0 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр"
+ },
+ {
+  "id": "classic-11170",
+  "source": "classic",
+  "name": "Brandy Sour",
+  "ingredients": [
+   {
+    "name": "Бренди",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Сахарная пудра",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-13068",
+  "source": "classic",
+  "name": "Brave Bull Shooter",
+  "ingredients": [
+   {
+    "name": "Текила",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Соус табаско",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17825",
+  "source": "classic",
+  "name": "Brigadier",
+  "ingredients": [
+   {
+    "name": "Горячий шоколад",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Зелёный Шартрез",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Хиринг",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Бокал купе"
+ },
+ {
+  "id": "classic-178311",
+  "source": "classic",
+  "name": "Broadside",
+  "ingredients": [
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Шотландский виски",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Биттер",
+    "amount": "3 капли"
+   },
+   {
+    "name": "Полынь",
+    "amount": "1 Fresh"
+   },
+   {
+    "name": "Лёд",
+    "amount": "кубики льда"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-178310",
+  "source": "classic",
+  "name": "Brooklyn",
+  "ingredients": [
+   {
+    "name": "Ржаной виски",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "3 дэша"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-13066",
+  "source": "classic",
+  "name": "Bruce's Puce",
+  "ingredients": [
+   {
+    "name": "Гренадин",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Калуа",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-16998",
+  "source": "classic",
+  "name": "Bruised Heart",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Малиновый ликёр Шамбор",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-14730",
+  "source": "classic",
+  "name": "Bubble Gum",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "1/4"
+   },
+   {
+    "name": "Банановый ликёр",
+    "amount": "1/4"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "1/4"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "1/4"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17035",
+  "source": "classic",
+  "name": "Buccaneer",
+  "ingredients": [
+   {
+    "name": "Корона",
+    "amount": "1"
+   },
+   {
+    "name": "Бакарди Лимон",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Пильзнер"
+ },
+ {
+  "id": "classic-14538",
+  "source": "classic",
+  "name": "Bumble Bee",
+  "ingredients": [
+   {
+    "name": "Бейлис",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Калуа",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Самбука",
+    "amount": "10 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-178356",
+  "source": "classic",
+  "name": "Butterfly Effect",
+  "ingredients": [
+   {
+    "name": "Малиновая водка",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Лимонад",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "дэш"
+   },
+   {
+    "name": "Мята",
+    "amount": "веточка"
+   }
+  ],
+  "method": "blend",
+  "glass": "hurricane",
+  "glassLabel": "Харрикейн",
+  "garnish": "Веточка мяты"
+ },
+ {
+  "id": "classic-14181",
+  "source": "classic",
+  "name": "Cafe Savoy",
+  "ingredients": [
+   {
+    "name": "Кофе",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Молоко",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Бренди",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-13206",
+  "source": "classic",
+  "name": "Caipirissima",
+  "ingredients": [
+   {
+    "name": "Лайм",
+    "amount": "2"
+   },
+   {
+    "name": "Сахар",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Белый ром",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "дроблёный лёд"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11205",
+  "source": "classic",
+  "name": "California Lemonade",
+  "ingredients": [
+   {
+    "name": "Купажированный виски",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1 шт."
+   },
+   {
+    "name": "Лайм",
+    "amount": "сок 1 шт."
+   },
+   {
+    "name": "Сахарная пудра",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "0 мл"
+   },
+   {
+    "name": "Газированная вода",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-16047",
+  "source": "classic",
+  "name": "Campari Beer",
+  "ingredients": [
+   {
+    "name": "Лагер",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Кампари",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пивная кружка"
+ },
+ {
+  "id": "classic-178329",
+  "source": "classic",
+  "name": "Captain Kidd's Punch",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Биттер",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Сахар",
+    "amount": "молотый"
+   },
+   {
+    "name": "Мускатный орех",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17065",
+  "source": "classic",
+  "name": "Caribbean Boilermaker",
+  "ingredients": [
+   {
+    "name": "Корона",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Светлый ром",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пильзнер"
+ },
+ {
+  "id": "classic-12796",
+  "source": "classic",
+  "name": "Caribbean Orange Liqueur",
+  "ingredients": [
+   {
+    "name": "Апельсин",
+    "amount": "3 large"
+   },
+   {
+    "name": "Водка",
+    "amount": "720 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "320 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-11222",
+  "source": "classic",
+  "name": "Casa Blanca",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "10 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-11224",
+  "source": "classic",
+  "name": "Casino Royale",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Яичный желток",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-17174",
+  "source": "classic",
+  "name": "Cherry Electric Lemonade",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Текила",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Белый ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Вишнёвый гренадин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "90 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Пинтa"
+ },
+ {
+  "id": "classic-11239",
+  "source": "classic",
+  "name": "Cherry Rum",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Вишнёвый бренди",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сливки 10%",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11242",
+  "source": "classic",
+  "name": "Chicago Fizz",
+  "ingredients": [
+   {
+    "name": "Светлый ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Портвейн",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Сахарная пудра",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Яичный белок",
+    "amount": "1"
+   },
+   {
+    "name": "Газированная вода",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-11243",
+  "source": "classic",
+  "name": "Chocolate Black Russian",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Шоколадное мороженое",
+    "amount": "150 мл"
+   }
+  ],
+  "method": "blend",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте"
+ },
+ {
+  "id": "classic-13328",
+  "source": "classic",
+  "name": "Chocolate Milk",
+  "ingredients": [
+   {
+    "name": "Шоколадный ликёр",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Молоко",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-11251",
+  "source": "classic",
+  "name": "City Slicker",
+  "ingredients": [
+   {
+    "name": "Бренди",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-11145",
+  "source": "classic",
+  "name": "Classic Old-Fashioned",
+  "ingredients": [
+   {
+    "name": "Биттер",
+    "amount": "3 дэша"
+   },
+   {
+    "name": "Вода",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "1"
+   },
+   {
+    "name": "Бурбон",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "1"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-11255",
+  "source": "classic",
+  "name": "Clove Cocktail",
+  "ingredients": [
+   {
+    "name": "Красный вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Терновый джин",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Вино",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-178369",
+  "source": "classic",
+  "name": "Cocktail Horse’s Neck",
+  "ingredients": [
+   {
+    "name": "Коньяк",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Имбирное пиво",
+    "amount": "100 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "3 капли"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-12798",
+  "source": "classic",
+  "name": "Coffee Liqueur",
+  "ingredients": [
+   {
+    "name": "Кофе",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Ванильный экстракт",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "600 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "945 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "600 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-12800",
+  "source": "classic",
+  "name": "Coffee-Vodka",
+  "ingredients": [
+   {
+    "name": "Вода",
+    "amount": "480 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "480 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Ваниль",
+    "amount": "1/2"
+   },
+   {
+    "name": "Водка",
+    "amount": "360 мл"
+   },
+   {
+    "name": "Карамельный краситель",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-17830",
+  "source": "classic",
+  "name": "Corn n Oil",
+  "ingredients": [
+   {
+    "name": "Лайм",
+    "amount": "1/2"
+   },
+   {
+    "name": "Фалернум",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Выдержанный ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Блэкстрэп ром",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17250",
+  "source": "classic",
+  "name": "Corpse Reviver",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Лилле Блан",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Абсент",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-14133",
+  "source": "classic",
+  "name": "Cosmopolitan Martini",
+  "ingredients": [
+   {
+    "name": "Куантро",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "сплэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-12802",
+  "source": "classic",
+  "name": "Cranberry Cordial",
+  "ingredients": [
+   {
+    "name": "Клюква",
+    "amount": "1/2 kg chopped"
+   },
+   {
+    "name": "Сахар",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Светлый ром",
+    "amount": "500 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-14608",
+  "source": "classic",
+  "name": "Cream Soda",
+  "ingredients": [
+   {
+    "name": "Пряный ром",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Имбирный эль",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-12808",
+  "source": "classic",
+  "name": "Creme de Menthe",
+  "ingredients": [
+   {
+    "name": "Сахар",
+    "amount": "1920 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "1440 мл"
+   },
+   {
+    "name": "Зерновой спирт",
+    "amount": "475 мл"
+   },
+   {
+    "name": "Мятный экстракт",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Пищевой краситель",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-13751",
+  "source": "classic",
+  "name": "Cuba Libra",
+  "ingredients": [
+   {
+    "name": "Тёмный ром",
+    "amount": "70 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "Squeeze"
+   },
+   {
+    "name": "Кола",
+    "amount": "до верха"
+   },
+   {
+    "name": "Лёд",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-13194",
+  "source": "classic",
+  "name": "Damned if you do",
+  "ingredients": [
+   {
+    "name": "Виски",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Хот Дамн (коричный ликёр)",
+    "amount": "10 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-15409",
+  "source": "classic",
+  "name": "Danbooka",
+  "ingredients": [
+   {
+    "name": "Кофе",
+    "amount": "3 части"
+   },
+   {
+    "name": "Эверклер (спирт)",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-17177",
+  "source": "classic",
+  "name": "Dark Caipirinha",
+  "ingredients": [
+   {
+    "name": "Тростниковый сахар",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1"
+   },
+   {
+    "name": "Кашаса",
+    "amount": "75 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-178334",
+  "source": "classic",
+  "name": "Death in the Afternoon",
+  "ingredients": [
+   {
+    "name": "Абсент",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Шампанское",
+    "amount": "до верха"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Бокал для маргариты"
+ },
+ {
+  "id": "classic-13128",
+  "source": "classic",
+  "name": "Diesel",
+  "ingredients": [
+   {
+    "name": "Лагер",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Сидр",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Сироп чёрной смородины",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пинтa"
+ },
+ {
+  "id": "classic-14466",
+  "source": "classic",
+  "name": "Dirty Nipple",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Самбука",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-16991",
+  "source": "classic",
+  "name": "Downshift",
+  "ingredients": [
+   {
+    "name": "Фруктовый пунш",
+    "amount": "2 части"
+   },
+   {
+    "name": "Спрайт",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Текила",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "Float Bacardi"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Харрикейн"
+ },
+ {
+  "id": "classic-17182",
+  "source": "classic",
+  "name": "Duchamp's Punch",
+  "ingredients": [
+   {
+    "name": "Писко",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Ананасовый сироп",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Сен-Жермен",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Перец",
+    "amount": "Pinch"
+   },
+   {
+    "name": "Лаванда",
+    "amount": "2 веточки"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-178346",
+  "source": "classic",
+  "name": "Elderflower Caipirinha",
+  "ingredients": [
+   {
+    "name": "Кашаса",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1"
+   },
+   {
+    "name": "Сироп бузины",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-17246",
+  "source": "classic",
+  "name": "Empellón Cocina's Fat-Washed Mezcal",
+  "ingredients": [
+   {
+    "name": "Мескаль",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Шоколадный ликёр",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Кофейный ликёр",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Пивной бокал"
+ },
+ {
+  "id": "classic-178309",
+  "source": "classic",
+  "name": "Espresso Rumtini",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ванильный сироп",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Эспрессо",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-13070",
+  "source": "classic",
+  "name": "Fahrenheit 5000",
+  "ingredients": [
+   {
+    "name": "Файрвотер",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка Абсолют Пепар",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Соус табаско",
+    "amount": "1 дэш"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-178344",
+  "source": "classic",
+  "name": "Figgy Thyme",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Мёд",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Инжир",
+    "amount": "3"
+   },
+   {
+    "name": "Тимьян",
+    "amount": "1 веточка"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "2 дэша"
+   },
+   {
+    "name": "Тоник",
+    "amount": "до верха"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-13202",
+  "source": "classic",
+  "name": "Flaming Dr. Pepper",
+  "ingredients": [
+   {
+    "name": "Амаретто",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Доктор Пеппер",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Пиво",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-16485",
+  "source": "classic",
+  "name": "Flaming Lamborghini",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Самбука",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-14688",
+  "source": "classic",
+  "name": "Freddy Kruger",
+  "ingredients": [
+   {
+    "name": "Егермейстер",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Самбука",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17248",
+  "source": "classic",
+  "name": "French Negroni",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Лилле",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Мартини",
+  "garnish": "Апельсиновая цедра"
+ },
+ {
+  "id": "classic-178352",
+  "source": "classic",
+  "name": "Frosé",
+  "ingredients": [
+   {
+    "name": "Роза",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Клубника",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "75 мл"
+   }
+  ],
+  "method": "blend",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178328",
+  "source": "classic",
+  "name": "Funk and Soul",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Абрикосовый нектар",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Гранатовый сок",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-15743",
+  "source": "classic",
+  "name": "Fuzzy Asshole",
+  "ingredients": [
+   {
+    "name": "Кофе",
+    "amount": "1/2"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "1/2"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-12758",
+  "source": "classic",
+  "name": "Gagliardo",
+  "ingredients": [
+   {
+    "name": "Персиковая водка",
+    "amount": "5 частей"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "3 части"
+   },
+   {
+    "name": "Гальяно",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Розовый сироп",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178340",
+  "source": "classic",
+  "name": "Garibaldi Negroni",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Кампари",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "для украшения"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая цедра"
+ },
+ {
+  "id": "classic-17255",
+  "source": "classic",
+  "name": "Gimlet",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Мартини",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-178342",
+  "source": "classic",
+  "name": "Gin and Soda",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Лайм",
+    "amount": "1/4"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-178314",
+  "source": "classic",
+  "name": "Gin Basil Smash",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Базилик",
+    "amount": "целый"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178366",
+  "source": "classic",
+  "name": "Gin Lemon",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "80 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 ломтик"
+   },
+   {
+    "name": "Лёд",
+    "amount": "кубики льда"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-17230",
+  "source": "classic",
+  "name": "Gin Rickey",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1/2 шт."
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   },
+   {
+    "name": "Лайм",
+    "amount": "для украшения"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-178365",
+  "source": "classic",
+  "name": "Gin Tonic",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Тоник",
+    "amount": "100 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1 ломтик"
+   },
+   {
+    "name": "Лёд",
+    "amount": "кубики льда"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-13497",
+  "source": "classic",
+  "name": "Green Goblin",
+  "ingredients": [
+   {
+    "name": "Сидр",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Лагер",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Блю кюрасао",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пинтa"
+ },
+ {
+  "id": "classic-17252",
+  "source": "classic",
+  "name": "Greyhound",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Грейпфрутовый сок",
+    "amount": "90 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-16262",
+  "source": "classic",
+  "name": "H.D.",
+  "ingredients": [
+   {
+    "name": "Виски",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "80 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пивная кружка"
+ },
+ {
+  "id": "classic-178313",
+  "source": "classic",
+  "name": "Halloween Punch",
+  "ingredients": [
+   {
+    "name": "Вишнёвый сок",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Апельсиновая цедра",
+    "amount": "3"
+   },
+   {
+    "name": "Хлопья чили",
+    "amount": "1"
+   },
+   {
+    "name": "Гвоздика",
+    "amount": "10"
+   },
+   {
+    "name": "Имбирь",
+    "amount": "6"
+   },
+   {
+    "name": "Водка",
+    "amount": "200 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Апельсиновая цедра"
+ },
+ {
+  "id": "classic-15813",
+  "source": "classic",
+  "name": "Herbal flame",
+  "ingredients": [
+   {
+    "name": "Хот Дамн (коричный ликёр)",
+    "amount": "225 мл"
+   },
+   {
+    "name": "Чай",
+    "amount": "very sweet"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Банка Мейсона"
+ },
+ {
+  "id": "classic-17044",
+  "source": "classic",
+  "name": "Homemade Kahlua",
+  "ingredients": [
+   {
+    "name": "Сахар",
+    "amount": "600 мл"
+   },
+   {
+    "name": "Кукурузный сироп",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ванильный экстракт",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "720 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "750 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-178316",
+  "source": "classic",
+  "name": "Honey Bee",
+  "ingredients": [
+   {
+    "name": "Белый ром",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Мёд",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "20 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "coupe",
+  "glassLabel": "Бокал для маргариты",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-14782",
+  "source": "classic",
+  "name": "Hot Creamy Bush",
+  "ingredients": [
+   {
+    "name": "Ирландский виски",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "35 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "180 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Бокал для айриш-кофе"
+ },
+ {
+  "id": "classic-178345",
+  "source": "classic",
+  "name": "Hot Toddy",
+  "ingredients": [
+   {
+    "name": "Виски",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Мёд",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Корица",
+    "amount": "1"
+   },
+   {
+    "name": "Лимон",
+    "amount": "1"
+   },
+   {
+    "name": "Гвоздика",
+    "amount": "2"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Бокал для айриш-кофе",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-17239",
+  "source": "classic",
+  "name": "Hunter's Moon",
+  "ingredients": [
+   {
+    "name": "Вермут",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Коктейльная вишня",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Лимонад",
+    "amount": "100 мл"
+   },
+   {
+    "name": "Ежевика",
+    "amount": "2"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Снифтер",
+  "garnish": "Коктейльная вишня"
+ },
+ {
+  "id": "classic-12772",
+  "source": "classic",
+  "name": "Iced Coffee Fillip",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "Strong cold"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-12706",
+  "source": "classic",
+  "name": "Imperial Cocktail",
+  "ingredients": [
+   {
+    "name": "Сок лайма",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Джин",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Апероль",
+    "amount": "40 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-12820",
+  "source": "classic",
+  "name": "Irish Cream",
+  "ingredients": [
+   {
+    "name": "Шотландский виски",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Смесь молока и сливок",
+    "amount": "300 мл"
+   },
+   {
+    "name": "Сгущённое молоко",
+    "amount": "1 банка"
+   },
+   {
+    "name": "Кокосовый сироп",
+    "amount": "3 капли"
+   },
+   {
+    "name": "Шоколадный сироп",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Бокал для айриш-кофе"
+ },
+ {
+  "id": "classic-16987",
+  "source": "classic",
+  "name": "Irish Curdling Cow",
+  "ingredients": [
+   {
+    "name": "Бейлис",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Бурбон",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "75 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-17015",
+  "source": "classic",
+  "name": "Irish Russian",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Калуа",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Кола",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Гиннесс",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-17178",
+  "source": "classic",
+  "name": "Jam Donut",
+  "ingredients": [
+   {
+    "name": "Бейлис",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Малиновый ликёр Шамбор",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "2 щепотки"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-15825",
+  "source": "classic",
+  "name": "Jamaican Coffee",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "0,2 стаканов"
+   },
+   {
+    "name": "Кофе",
+    "amount": "0,2 стаканов"
+   },
+   {
+    "name": "Вода",
+    "amount": "0,5 стакан"
+   },
+   {
+    "name": "Взбитые сливки",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте"
+ },
+ {
+  "id": "classic-14956",
+  "source": "classic",
+  "name": "Jello shots",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "480 мл"
+   },
+   {
+    "name": "Желе",
+    "amount": "3 упаковки"
+   },
+   {
+    "name": "Вода",
+    "amount": "720 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-13775",
+  "source": "classic",
+  "name": "Jelly Bean",
+  "ingredients": [
+   {
+    "name": "Ежевичный бренди",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Анис",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Кордиал"
+ },
+ {
+  "id": "classic-16178",
+  "source": "classic",
+  "name": "Jitterbug",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "90 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "3 дэша"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "Around rim put 1 pinch"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "3 дэша"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-16951",
+  "source": "classic",
+  "name": "Kioki Coffee",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Бренди",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Кофе",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-178359",
+  "source": "classic",
+  "name": "Kiwi Martini",
+  "ingredients": [
+   {
+    "name": "Киви",
+    "amount": "1/2"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-17006",
+  "source": "classic",
+  "name": "Kool First Aid",
+  "ingredients": [
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Напиток Kool-Aid",
+    "amount": "5 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-13190",
+  "source": "classic",
+  "name": "Kool-Aid Shot",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Терновый джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс"
+ },
+ {
+  "id": "classic-14446",
+  "source": "classic",
+  "name": "Kool-Aid Slammer",
+  "ingredients": [
+   {
+    "name": "Напиток Kool-Aid",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "15 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-14456",
+  "source": "classic",
+  "name": "Kurant Tea",
+  "ingredients": [
+   {
+    "name": "Водка Абсолют Курант",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Чай",
+    "amount": "Turkish apple"
+   },
+   {
+    "name": "Сахар",
+    "amount": "(if needed)"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Шампанский флюте"
+ },
+ {
+  "id": "classic-178335",
+  "source": "classic",
+  "name": "Lazy Coconut Paloma",
+  "ingredients": [
+   {
+    "name": "Кокосовый ликёр",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Грейпфрутовый сок",
+    "amount": "75 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-14366",
+  "source": "classic",
+  "name": "Lemon Drop",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "70 мл"
+   },
+   {
+    "name": "Куантро",
+    "amount": "70 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "сок 1 дольки"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178360",
+  "source": "classic",
+  "name": "Lemon Elderflower Spritzer",
+  "ingredients": [
+   {
+    "name": "Сироп бузины",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "80 мл"
+   },
+   {
+    "name": "Свежий лимонный сок",
+    "amount": "до верха"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-12752",
+  "source": "classic",
+  "name": "Lemon Shot",
+  "ingredients": [
+   {
+    "name": "Гальяно",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Водка Абсолют Цитрон",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "дольки"
+   },
+   {
+    "name": "Сахар",
+    "amount": "Bacardi"
+   },
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "shake",
+  "glass": "shot",
+  "glassLabel": "Шот",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-15086",
+  "source": "classic",
+  "name": "Limona Corona",
+  "ingredients": [
+   {
+    "name": "Корона",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Бакарди Лимон",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пивной бокал"
+ },
+ {
+  "id": "classic-14378",
+  "source": "classic",
+  "name": "Lunch Box",
+  "ingredients": [
+   {
+    "name": "Пиво",
+    "amount": "0,8 бутылка"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пинтa",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-15224",
+  "source": "classic",
+  "name": "Malibu Twister",
+  "ingredients": [
+   {
+    "name": "Ром Малибу",
+    "amount": "2 части"
+   },
+   {
+    "name": "Сок Tropicana",
+    "amount": "2 части"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-178358",
+  "source": "classic",
+  "name": "Mango Mojito",
+  "ingredients": [
+   {
+    "name": "Лайм",
+    "amount": "3"
+   },
+   {
+    "name": "Манго",
+    "amount": "1 Fresh"
+   },
+   {
+    "name": "Мята",
+    "amount": "веточка"
+   },
+   {
+    "name": "Белый ром",
+    "amount": "200 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "кубики льда"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "blend",
+  "glass": "highball",
+  "glassLabel": "Банка",
+  "garnish": "Веточка мяты"
+ },
+ {
+  "id": "classic-17256",
+  "source": "classic",
+  "name": "Martinez 2",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Красный вермут",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ликёр мараскино",
+    "amount": "5 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "2 дэша"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-11720",
+  "source": "classic",
+  "name": "Martinez Cocktail",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Сухой вермут",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "0 мл"
+   },
+   {
+    "name": "Апельсиновый биттер",
+    "amount": "1 дэш"
+   },
+   {
+    "name": "Вишня",
+    "amount": "1"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-178370",
+  "source": "classic",
+  "name": "Mauresque",
+  "ingredients": [
+   {
+    "name": "Рикар",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Миндальный сироп оршад",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-13936",
+  "source": "classic",
+  "name": "Miami Vice",
+  "ingredients": [
+   {
+    "name": "Ром 151 (75,5%)",
+    "amount": "150 мл"
+   },
+   {
+    "name": "Микс для пина-колады",
+    "amount": "замороженный"
+   },
+   {
+    "name": "Микс для дайкири",
+    "amount": "замороженный"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-178343",
+  "source": "classic",
+  "name": "Michelada",
+  "ingredients": [
+   {
+    "name": "Пиво",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Томатный сок",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Острый соус",
+    "amount": "дэш"
+   },
+   {
+    "name": "Вустерский соус",
+    "amount": "дэш"
+   },
+   {
+    "name": "Соевый соус",
+    "amount": "дэш"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пинтa",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-14842",
+  "source": "classic",
+  "name": "Midnight Mint",
+  "ingredients": [
+   {
+    "name": "Бейлис",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Белый крем де мент",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Сливки",
+    "amount": "25 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал"
+ },
+ {
+  "id": "classic-14209",
+  "source": "classic",
+  "name": "Mocha-Berry",
+  "ingredients": [
+   {
+    "name": "Кофе",
+    "amount": "180 мл"
+   },
+   {
+    "name": "Малиновый ликёр Шамбор",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Какао-порошок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Взбитые сливки",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Бокал для айриш-кофе"
+ },
+ {
+  "id": "classic-15841",
+  "source": "classic",
+  "name": "Mojito Extra",
+  "ingredients": [
+   {
+    "name": "Мята",
+    "amount": "0,5 горсть"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Тёмный ром",
+    "amount": "1/8 L Jamaican"
+   },
+   {
+    "name": "Содовая",
+    "amount": "125 мл"
+   },
+   {
+    "name": "Ангостура",
+    "amount": "8 капель"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Веточка мяты"
+ },
+ {
+  "id": "classic-16196",
+  "source": "classic",
+  "name": "Moranguito",
+  "ingredients": [
+   {
+    "name": "Абсент",
+    "amount": "2/5"
+   },
+   {
+    "name": "Текила",
+    "amount": "2/5"
+   },
+   {
+    "name": "Гренадин",
+    "amount": "1/5"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-14053",
+  "source": "classic",
+  "name": "Mother's Milk",
+  "ingredients": [
+   {
+    "name": "Гольдшлягер",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Ирисовый шнапс",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Молоко",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-178355",
+  "source": "classic",
+  "name": "Mountain Bramble",
+  "ingredients": [
+   {
+    "name": "Джин",
+    "amount": "60 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Сахарный сироп",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Ежевика",
+    "amount": "молотый"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   },
+   {
+    "name": "Мята",
+    "amount": "для украшения"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс",
+  "garnish": "Веточка мяты"
+ },
+ {
+  "id": "classic-16041",
+  "source": "classic",
+  "name": "Mudslinger",
+  "ingredients": [
+   {
+    "name": "Саузерн Комфорт",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "1000 мл"
+   },
+   {
+    "name": "Пепси",
+    "amount": "750 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-12988",
+  "source": "classic",
+  "name": "Mulled Wine",
+  "ingredients": [
+   {
+    "name": "Вода",
+    "amount": "720 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Гвоздика",
+    "amount": "12"
+   },
+   {
+    "name": "Корица",
+    "amount": "2"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "1"
+   },
+   {
+    "name": "Красное вино",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Бренди",
+    "amount": "60 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-15330",
+  "source": "classic",
+  "name": "Orange Crush",
+  "ingredients": [
+   {
+    "name": "Водка",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Трипл сек",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-16992",
+  "source": "classic",
+  "name": "Pink Penocha",
+  "ingredients": [
+   {
+    "name": "Эверклер (спирт)",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "1750 мл"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "1750 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "3785 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "3785 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-13198",
+  "source": "classic",
+  "name": "Quick F**K",
+  "ingredients": [
+   {
+    "name": "Калуа",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-14087",
+  "source": "classic",
+  "name": "Red Snapper",
+  "ingredients": [
+   {
+    "name": "Кроун Роял",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "45 мл"
+   }
+  ],
+  "method": "shake",
+  "glass": "rocks",
+  "glassLabel": "Рокс"
+ },
+ {
+  "id": "classic-17122",
+  "source": "classic",
+  "name": "Royal Bitch",
+  "ingredients": [
+   {
+    "name": "Франжелико",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Кроун Роял",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-15082",
+  "source": "classic",
+  "name": "Royal Flush",
+  "ingredients": [
+   {
+    "name": "Кроун Роял",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Малиновый ликёр Шамбор",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Рокс"
+ },
+ {
+  "id": "classic-14978",
+  "source": "classic",
+  "name": "Rum Punch",
+  "ingredients": [
+   {
+    "name": "Ром",
+    "amount": "mikey bottle"
+   },
+   {
+    "name": "Имбирный эль",
+    "amount": "large bottle"
+   },
+   {
+    "name": "Фруктовый пунш",
+    "amount": "355 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "355 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "дроблёный лёд"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Пуншевая чаша",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-16250",
+  "source": "classic",
+  "name": "Rum Runner",
+  "ingredients": [
+   {
+    "name": "Ром Малибу",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Ежевичный бренди",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "105 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "105 мл"
+   },
+   {
+    "name": "Клюквенный морс",
+    "amount": "105 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "martini",
+  "glassLabel": "Коктейльный бокал",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-13020",
+  "source": "classic",
+  "name": "Sangria",
+  "ingredients": [
+   {
+    "name": "Красное вино",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Сахар",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Гвоздика",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Корица",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кувшин",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-13026",
+  "source": "classic",
+  "name": "Sangria The Best",
+  "ingredients": [
+   {
+    "name": "Красное вино",
+    "amount": "1500 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Лимон",
+    "amount": "1 large"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "1 large"
+   },
+   {
+    "name": "Яблоко",
+    "amount": "1 large"
+   },
+   {
+    "name": "Бренди",
+    "amount": "105 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Кувшин",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-12854",
+  "source": "classic",
+  "name": "Scottish Highland Liqueur",
+  "ingredients": [
+   {
+    "name": "Джонни Уокер",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Мёд",
+    "amount": "360 мл"
+   },
+   {
+    "name": "Корень дягиля",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Семена фенхеля",
+    "amount": "0 мл"
+   },
+   {
+    "name": "Лимонная цедра",
+    "amount": "2 2 inch strips"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная цедра"
+ },
+ {
+  "id": "classic-16985",
+  "source": "classic",
+  "name": "Shot-gun",
+  "ingredients": [
+   {
+    "name": "Джим Бим",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Джек Дэниелс",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Вайлд Тёрки",
+    "amount": "30 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-178306",
+  "source": "classic",
+  "name": "Slippery Nipple",
+  "ingredients": [
+   {
+    "name": "Самбука",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Айриш крим",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-17141",
+  "source": "classic",
+  "name": "Smut",
+  "ingredients": [
+   {
+    "name": "Красное вино",
+    "amount": "0,3 частей"
+   },
+   {
+    "name": "Персиковый шнапс",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Пепси",
+    "amount": "0,3 частей"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "0,3 частей"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пивная кружка",
+  "garnish": "Апельсиновая долька"
+ },
+ {
+  "id": "classic-13389",
+  "source": "classic",
+  "name": "Snake Bite (UK)",
+  "ingredients": [
+   {
+    "name": "Лагер",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Сидр",
+    "amount": "235 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пинтa"
+ },
+ {
+  "id": "classic-15789",
+  "source": "classic",
+  "name": "Snakebite and Black",
+  "ingredients": [
+   {
+    "name": "Лагер",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Сидр",
+    "amount": "235 мл"
+   },
+   {
+    "name": "Морс из чёрной смородины",
+    "amount": "A little bit of"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Пинтa"
+ },
+ {
+  "id": "classic-15521",
+  "source": "classic",
+  "name": "Swedish Coffee",
+  "ingredients": [
+   {
+    "name": "Кофе",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Аквавит",
+    "amount": "40 мл"
+   },
+   {
+    "name": "Сахар",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-13024",
+  "source": "classic",
+  "name": "Sweet Sangria",
+  "ingredients": [
+   {
+    "name": "Красное вино",
+    "amount": "2 бутылки"
+   },
+   {
+    "name": "Сахар",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Вода",
+    "amount": "480 мл"
+   },
+   {
+    "name": "Яблоко",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "дольки"
+   },
+   {
+    "name": "Лайм",
+    "amount": "дольки"
+   },
+   {
+    "name": "Лимон",
+    "amount": "по вкусу"
+   },
+   {
+    "name": "Фреска",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кувшин",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-14860",
+  "source": "classic",
+  "name": "Talos Coffee",
+  "ingredients": [
+   {
+    "name": "Гран Марнье",
+    "amount": "3 части"
+   },
+   {
+    "name": "Кофе",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Снифтер"
+ },
+ {
+  "id": "classic-15515",
+  "source": "classic",
+  "name": "Tennesee Mud",
+  "ingredients": [
+   {
+    "name": "Кофе",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Джек Дэниелс",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "120 мл"
+   },
+   {
+    "name": "Взбитые сливки",
+    "amount": "по вкусу"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ },
+ {
+  "id": "classic-178307",
+  "source": "classic",
+  "name": "Tequila Slammer",
+  "ingredients": [
+   {
+    "name": "Текила",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Лимонад 7-Up",
+    "amount": "1 часть"
+   }
+  ],
+  "method": "build",
+  "glass": "hurricane",
+  "glassLabel": "Харрикейн"
+ },
+ {
+  "id": "classic-14602",
+  "source": "classic",
+  "name": "Tequila Surprise",
+  "ingredients": [
+   {
+    "name": "Текила",
+    "amount": "до верха"
+   },
+   {
+    "name": "Соус табаско",
+    "amount": "About 8 drops"
+   }
+  ],
+  "method": "stir",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-15178",
+  "source": "classic",
+  "name": "Texas Rattlesnake",
+  "ingredients": [
+   {
+    "name": "Юкон Джек",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Вишнёвый бренди",
+    "amount": "0,5 часть"
+   },
+   {
+    "name": "Саузерн Комфорт",
+    "amount": "1 часть"
+   },
+   {
+    "name": "Кисло-сладкий микс",
+    "amount": "сплэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-12856",
+  "source": "classic",
+  "name": "Tia-Maria",
+  "ingredients": [
+   {
+    "name": "Вода",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Коричневый сахар",
+    "amount": "3/4-1 cup"
+   },
+   {
+    "name": "Кофе",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Ром",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Ванильный экстракт",
+    "amount": "20 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-15006",
+  "source": "classic",
+  "name": "Turkeyball",
+  "ingredients": [
+   {
+    "name": "Вайлд Тёрки",
+    "amount": "30 мл"
+   },
+   {
+    "name": "Амаретто",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "сплэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "shot",
+  "glassLabel": "Шот"
+ },
+ {
+  "id": "classic-178326",
+  "source": "classic",
+  "name": "White Wine Sangria",
+  "ingredients": [
+   {
+    "name": "Лайм",
+    "amount": "1"
+   },
+   {
+    "name": "Лимон",
+    "amount": "1"
+   },
+   {
+    "name": "Белое вино",
+    "amount": "750 мл"
+   },
+   {
+    "name": "Клубника",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Яблоко",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Яблочный бренди",
+    "amount": "135 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кувшин",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-13058",
+  "source": "classic",
+  "name": "Wine Punch",
+  "ingredients": [
+   {
+    "name": "Красное вино",
+    "amount": "1 бутылка"
+   },
+   {
+    "name": "Лимон",
+    "amount": "2"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "240 мл"
+   },
+   {
+    "name": "Апельсин",
+    "amount": "3"
+   },
+   {
+    "name": "Ананасовый сок",
+    "amount": "240 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-178347",
+  "source": "classic",
+  "name": "Winter Rita",
+  "ingredients": [
+   {
+    "name": "Текила",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Кампари",
+    "amount": "10 мл"
+   },
+   {
+    "name": "Сок лайма",
+    "amount": "25 мл"
+   },
+   {
+    "name": "Апельсиновый сок",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Розмариновый сироп",
+    "amount": "15 мл"
+   },
+   {
+    "name": "Соль",
+    "amount": "дэш"
+   }
+  ],
+  "method": "shake",
+  "glass": "highball",
+  "glassLabel": "Хайбол",
+  "garnish": "Долька лайма"
+ },
+ {
+  "id": "classic-15801",
+  "source": "classic",
+  "name": "Zimadori Zinger",
+  "ingredients": [
+   {
+    "name": "Дынный ликёр Мидори",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Зима",
+    "amount": "360 мл"
+   }
+  ],
+  "method": "stir",
+  "glass": "highball",
+  "glassLabel": "Хайбол"
+ },
+ {
+  "id": "classic-16942",
+  "source": "classic",
+  "name": "Zipperhead",
+  "ingredients": [
+   {
+    "name": "Малиновый ликёр Шамбор",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Водка",
+    "amount": "45 мл"
+   },
+   {
+    "name": "Содовая",
+    "amount": "до верха"
+   }
+  ],
+  "method": "stir",
+  "glass": "rocks",
+  "glassLabel": "Бокал для виски сауэр"
+ },
+ {
+  "id": "classic-14594",
+  "source": "classic",
+  "name": "Zizi Coin-coin",
+  "ingredients": [
+   {
+    "name": "Куантро",
+    "amount": "50 мл"
+   },
+   {
+    "name": "Лимонный сок",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Лёд",
+    "amount": "кубики льда"
+   },
+   {
+    "name": "Лимон",
+    "amount": "or lime"
+   }
+  ],
+  "method": "stir",
+  "glass": "coupe",
+  "glassLabel": "Бокал купе",
+  "garnish": "Лимонная долька"
+ },
+ {
+  "id": "classic-15328",
+  "source": "classic",
+  "name": "Zorro",
+  "ingredients": [
+   {
+    "name": "Самбука",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Бейлис",
+    "amount": "20 мл"
+   },
+   {
+    "name": "Белый крем де мент",
+    "amount": "20 мл"
+   }
+  ],
+  "method": "build",
+  "glass": "highball",
+  "glassLabel": "Кружка"
+ }
+]

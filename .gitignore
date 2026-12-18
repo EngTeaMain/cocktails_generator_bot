@@ -16,7 +16,9 @@ pnpm-debug.log*
 *.db
 *.sqlite
 *.sqlite3
-data/
+/data/
+
+scripts/.cache/
 
 .DS_Store
 Thumbs.db
