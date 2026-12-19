@@ -1,5 +1,6 @@
 import { METHOD_LABELS, METHOD_STEPS, type Cocktail } from '../../../src/core/types.js';
 import { votesLabel } from '../format.js';
+import { Icon } from './ArtDeco.js';
 
 export interface CocktailCardProps {
   cocktail: Cocktail;
@@ -16,9 +17,9 @@ export interface CocktailCardProps {
 }
 
 function rankLabel(rank: number): string {
-  if (rank === 1) return '🥇';
-  if (rank === 2) return '🥈';
-  if (rank === 3) return '🥉';
+  if (rank === 1) return 'I';
+  if (rank === 2) return 'II';
+  if (rank === 3) return 'III';
   return String(rank);
 }
 
@@ -68,14 +69,14 @@ export function CocktailCard({
           <h3>{cocktail.name}</h3>
           <div className="badges">
             <span className={`badge ${cocktail.source}`}>{cocktail.source === 'classic' ? 'Классика' : 'Новинка'}</span>
-            {cocktail.abv ? <span className="badge subtle">≈ {cocktail.abv}% об.</span> : null}
+            {cocktail.abv ? <span className="badge subtle">{cocktail.abv}% об.</span> : null}
             {author ? <span className="badge subtle">от {author}</span> : null}
             {votedByMe ? <span className="badge subtle">ваш выбор</span> : null}
           </div>
         </div>
         {selectable ? (
           <span className={`check ${selected ? 'on' : ''}`} aria-hidden="true">
-            {selected ? '✓' : ''}
+            {selected ? <Icon name="check" size={15} /> : null}
           </span>
         ) : votes !== undefined ? (
           <span className="votes-pill">{votesLabel(votes)}</span>
@@ -94,7 +95,7 @@ export function CocktailCard({
       <div className="cocktail-meta">
         <div className="meta-line">
           <span className="method-chip">{METHOD_LABELS[cocktail.method]}</span>
-          <span>{cocktail.glassLabel}</span>
+          <span className="glass-name">{cocktail.glassLabel}</span>
         </div>
         <p className="hint">{cocktail.instructions ?? METHOD_STEPS[cocktail.method]}</p>
         {cocktail.garnish ? <p className="hint">Украшение: {cocktail.garnish}</p> : null}

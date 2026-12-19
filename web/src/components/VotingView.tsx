@@ -3,6 +3,7 @@ import type { SessionResponse } from '../../../src/api/app.js';
 import { MAX_VOTES } from '../../../src/core/types.js';
 import { CocktailCard } from './CocktailCard.js';
 import { Participants } from './Participants.js';
+import { Icon } from './ArtDeco.js';
 
 export interface VotingViewProps {
   session: SessionResponse;
@@ -60,7 +61,10 @@ export function VotingView({ session, busy, onVote, onFinish }: VotingViewProps)
       </section>
 
       {hasVoted ? (
-        <div className="banner ok">✓ Ваш голос отправлен. Ждём остальных участников…</div>
+        <div className="banner ok">
+          <Icon name="check" size={16} />
+          <span>Ваш голос отправлен. Ждём остальных участников…</span>
+        </div>
       ) : (
         <div className="banner">
           Отметь до {MAX_VOTES} коктейлей, которые понравились больше всего. Голос нельзя изменить после отправки.
@@ -106,7 +110,8 @@ export function VotingView({ session, busy, onVote, onFinish }: VotingViewProps)
       {session.canFinish ? (
         <div className="finish-wrap">
           <button className="btn ghost danger" onClick={onFinish} disabled={busy !== null}>
-            {busy === 'finish' ? 'Завершаем…' : 'Завершить голосование досрочно'}
+            <Icon name="flag" />
+            {busy === 'finish' ? 'Завершаем…' : 'Завершить досрочно'}
           </button>
           <p className="hint center">Доступно только создателю сессии. Голоса, отправленные к этому моменту, сохранятся.</p>
         </div>

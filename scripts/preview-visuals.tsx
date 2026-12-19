@@ -194,7 +194,7 @@ function exportMock(s: Sample): string {
     `<div class="export-ing"><span class="export-dot" style="background:${i.color}"></span><span>${esc(i.name)}</span><span class="export-ml">40 мл</span></div>`;
   return `
     <div class="export-frame">
-      <div class="export-top"><span class="export-brand">🍸 Коктейльная рулетка</span><span class="export-tag">Новинка</span></div>
+      <div class="export-top"><span class="export-brand">Коктейльная рулетка</span><span class="export-tag">Новинка</span></div>
       <div class="export-mid">
         <div class="export-col left">${left.map(row).join('')}</div>
         <div class="export-art-wrap">${art}</div>

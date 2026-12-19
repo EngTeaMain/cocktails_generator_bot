@@ -4,6 +4,7 @@ import type { SessionResponse } from '../../../src/api/app.js';
 import type { SpinMode } from '../../../src/store/sessions.js';
 import { CocktailCard } from './CocktailCard.js';
 import { Participants } from './Participants.js';
+import { Icon } from './ArtDeco.js';
 
 const MODES: Array<{ id: SpinMode; label: string; hint: string }> = [
   { id: 'mix', label: 'Микс', hint: '50/50: половина классики, половина новинок от генератора' },
@@ -44,9 +45,11 @@ export function SpinView({ session, lastSpin, busy, onSpin, onMode, onStartVotin
         </div>
         <div className="row gap">
           <button className="btn secondary" onClick={onShare}>
-            Поделиться ссылкой
+            <Icon name="share" />
+            Поделиться
           </button>
           <button className="btn ghost" onClick={onCopy}>
+            <Icon name="copy" />
             Копировать
           </button>
         </div>
@@ -80,14 +83,18 @@ export function SpinView({ session, lastSpin, busy, onSpin, onMode, onStartVotin
       </section>
 
       <button className="btn primary big roulette-btn" onClick={onSpin} disabled={busy !== null}>
-        {spinning ? 'Крутим…' : '🎲 Крутить рулетку'}
+        <Icon name="dice" size={20} />
+        {spinning ? 'Крутим…' : 'Крутить рулетку'}
       </button>
 
       {lastSpin ? (
         <section className="card result-card" ref={cardRef}>
           <div className="section-head">
             <div className="card-label">Выпало</div>
-            <span className="added-note">✓ в общем пуле</span>
+            <span className="added-note">
+              <Icon name="check" size={14} />
+              в общем пуле
+            </span>
           </div>
           <CocktailCard cocktail={lastSpin} />
         </section>
@@ -101,8 +108,9 @@ export function SpinView({ session, lastSpin, busy, onSpin, onMode, onStartVotin
           <p className="hint">Пока пусто. Крути рулетку — всё выпавшее попадёт сюда и будет участвовать в голосовании.</p>
         ) : (
           <ul className="pool-list">
-            {pool.map((item) => (
+            {pool.map((item, idx) => (
               <li key={item.key} className="pool-row">
+                <span className="pool-index">{String(idx + 1).padStart(2, '0')}</span>
                 <div className="pool-row-main">
                   <span className="pool-name">{item.cocktail.name}</span>
                   <span className="pool-sub">
@@ -120,6 +128,7 @@ export function SpinView({ session, lastSpin, busy, onSpin, onMode, onStartVotin
       </section>
 
       <button className="btn accent big" onClick={onStartVoting} disabled={busy !== null || pool.length === 0}>
+        <Icon name="ballot" />
         {busy === 'start-voting' ? 'Запускаем…' : 'Начать голосование'}
       </button>
       <p className="hint center">

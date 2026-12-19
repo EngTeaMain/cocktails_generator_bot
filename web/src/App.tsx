@@ -16,6 +16,7 @@ import { HomeView } from './components/HomeView.js';
 import { SpinView } from './components/SpinView.js';
 import { VotingView } from './components/VotingView.js';
 import { ResultsView } from './components/ResultsView.js';
+import { DecoMark, Icon, IconFrame, Ornament } from './components/ArtDeco.js';
 import { votesLabel } from './format.js';
 
 const STORAGE_KEY = 'cocktails.sessionId';
@@ -249,7 +250,7 @@ export default function App() {
 
   const shareInvite = useCallback(async () => {
     if (!session) return;
-    const text = 'Присоединяйся к коктейльной рулетке 🍸 Крутим коктейли и выбираем лучший!';
+    const text = 'Присоединяйся к коктейльной рулетке! Крутим коктейли и выбираем лучший.';
     if (openTelegramShare(session.inviteLink, text)) return;
     if (navigator.share) {
       try {
@@ -276,7 +277,7 @@ export default function App() {
       .filter((r) => r.votes > 0)
       .slice(0, 10)
       .map((r) => `${r.rank}. ${r.cocktail.name} — ${votesLabel(r.votes)}`);
-    const text = ['Итоги коктейльной рулетки 🍸', ...(lines.length ? lines : ['Голосов нет, но пул был огонь!'])].join(
+    const text = ['Итоги коктейльной рулетки', ...(lines.length ? lines : ['Голосов нет, но коктейли удались!'])].join(
       '\n',
     );
     if (openTelegramShare(session.inviteLink, text)) return;
@@ -312,10 +313,12 @@ export default function App() {
   if (screen === 'error') {
     return (
       <div className="screen center-screen">
-        <div className="hero-emoji" aria-hidden="true">
-          🍹
-        </div>
+        <IconFrame>
+          <Icon name="diamond" size={40} />
+        </IconFrame>
+        <div className="hero-eyebrow">Осечка вечера</div>
         <h2>Не получилось открыть сессию</h2>
+        <Ornament />
         <p className="hint center">{errorText}</p>
         <button className="btn primary big" onClick={goHome}>
           На главную
@@ -338,9 +341,7 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <span className="brand-emoji" aria-hidden="true">
-            🍸
-          </span>
+          <DecoMark className="brand-mark" />
           <span className="brand-name">Коктейльная рулетка</span>
         </div>
         <span className={`phase-chip phase-${session.phase}`}>{PHASE_LABEL[session.phase]}</span>

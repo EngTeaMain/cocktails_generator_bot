@@ -79,7 +79,7 @@ export function createServerApp(config: ServerConfig): ServerInstance {
         });
         await bot.api
           .setChatMenuButton({
-            menu_button: { type: 'web_app', text: 'Открыть рулетку', web_app: { url: base } },
+            menu_button: { type: 'web_app', text: 'Коктейльная рулетка', web_app: { url: base } },
           })
           .catch((err) => console.warn('[bot] setChatMenuButton failed:', err?.message ?? err));
       } else {
