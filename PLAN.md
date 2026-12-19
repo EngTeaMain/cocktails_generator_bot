@@ -125,7 +125,7 @@ interface Cocktail {
 ## 6. Бот
 
 - `/start` → приветствие, кнопка «Открыть приложение» (menu button настраивается в BotFather на `https://<domain>`).
-- Deep link `https://t.me/<bot>?startapp=s_<sessionId>`: Mini App читает `startParam`, автоматически вступает в сессию.
+- Deep link `https://t.me/<bot>?start=s_<sessionId>`: бот отвечает кнопкой с web_app URL `/?s=<id>`, Mini App автоматически вступает в сессию (не требует Main Mini App).
 - `/start s_<id>` в боте — запасной путь: бот отвечает кнопкой web_app на приглашение.
 - Бот не хранит состояние; вся логика в Mini App и API.
 

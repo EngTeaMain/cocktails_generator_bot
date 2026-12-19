@@ -28,7 +28,7 @@ export function createApiApp(deps: ApiDeps): Hono<AppEnv> {
 
   const inviteLink = (id: string): string => {
     const username = deps.getBotUsername?.();
-    if (username) return `https://t.me/${username}?startapp=s_${id}`;
+    if (username) return `https://t.me/${username}?start=s_${id}`;
     const base = (deps.publicUrl ?? '').replace(/\/+$/, '');
     return `${base}/?s=${id}`;
   };

@@ -110,7 +110,7 @@ describe('API: full roulette cycle', () => {
     expect(created.status).toBe(201);
     const createdBody = (await created.json()) as { session: { id: string; inviteLink: string } };
     const id = createdBody.session.id;
-    expect(createdBody.session.inviteLink).toBe(`https://t.me/cocktail_test_bot?startapp=s_${id}`);
+    expect(createdBody.session.inviteLink).toBe(`https://t.me/cocktail_test_bot?start=s_${id}`);
 
     // Кэрол ещё не в сессии.
     const outsider = await app.request(`/api/sessions/${id}`, { headers: auth(carol) });
