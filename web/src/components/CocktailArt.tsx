@@ -1,5 +1,8 @@
-import { useId } from 'react';
+import { useRef } from 'react';
 import type { GlassId, VisualSpec } from '../../../src/core/types.js';
+
+// Счётчик, а не useId: id должны быть уникальны и при отдельных renderToStaticMarkup (превью, экспорт).
+let artSequence = 0;
 
 export interface CocktailArtProps {
   spec: VisualSpec;
@@ -213,8 +216,12 @@ function Garnish({ kind, id }: { kind: string; id: string }) {
 }
 
 export function CocktailArt({ spec, className, title }: CocktailArtProps) {
-  const reactId = useId();
-  const uid = reactId.replace(/[^a-zA-Z0-9_-]/g, '');
+  const idRef = useRef<string | null>(null);
+  if (!idRef.current) {
+    artSequence += 1;
+    idRef.current = `ca${artSequence}`;
+  }
+  const uid = idRef.current;
   const g = GLASS[spec.glass];
   const layers = spec.layers.length > 0 ? spec.layers : [{ color: '#d6b06c', ratio: 1 }];
   const totalRatio = layers.reduce((s, l) => s + Math.max(0, l.ratio), 0) || 1;
