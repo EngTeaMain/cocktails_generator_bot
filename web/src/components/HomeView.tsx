@@ -1,3 +1,5 @@
+import type { VisualSpec } from '../../../src/core/types.js';
+import { CocktailArt } from './CocktailArt.js';
 import { DecoEmblem, Icon, Ornament } from './ArtDeco.js';
 
 const STEPS = [
@@ -9,6 +11,43 @@ const STEPS = [
 
 const ROMAN = ['I', 'II', 'III', 'IV'];
 
+const SHELF: VisualSpec[] = [
+  {
+    glass: 'coupe',
+    layers: [
+      { color: '#d97b2e', ratio: 0.35 },
+      { color: '#f0c46a', ratio: 0.65 },
+    ],
+    ice: 'none',
+    garnish: ['orange'],
+    bubbles: true,
+    cream: false,
+  },
+  {
+    glass: 'hurricane',
+    layers: [
+      { color: '#c2183a', ratio: 0.22 },
+      { color: '#f47c42', ratio: 0.38 },
+      { color: '#f2d9b0', ratio: 0.4 },
+    ],
+    ice: 'cubes',
+    garnish: ['orange'],
+    bubbles: false,
+    cream: false,
+  },
+  {
+    glass: 'rocks',
+    layers: [
+      { color: '#7a2a18', ratio: 0.35 },
+      { color: '#d98a3a', ratio: 0.65 },
+    ],
+    ice: 'cubes',
+    garnish: ['cherry', 'orange'],
+    bubbles: false,
+    cream: false,
+  },
+];
+
 export function HomeView({ busy, onCreate }: { busy: boolean; onCreate: () => void }) {
   return (
     <div className="screen home">
@@ -18,6 +57,13 @@ export function HomeView({ busy, onCreate }: { busy: boolean; onCreate: () => vo
         <h1>Коктейльная рулетка</h1>
         <Ornament />
         <p className="tagline">Крути рулетку с друзьями, выбирай лучший коктейль вечера и забирай рецепты.</p>
+        <div className="home-shelf" aria-hidden="true">
+          {SHELF.map((spec, i) => (
+            <div className="shelf-item" key={i}>
+              <CocktailArt spec={spec} className="shelf-art" />
+            </div>
+          ))}
+        </div>
       </div>
 
       <div className="card steps">

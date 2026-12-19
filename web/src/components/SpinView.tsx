@@ -3,8 +3,10 @@ import type { Cocktail } from '../../../src/core/types.js';
 import type { SessionResponse } from '../../../src/api/app.js';
 import type { SpinMode } from '../../../src/store/sessions.js';
 import { CocktailCard } from './CocktailCard.js';
+import { CocktailArt } from './CocktailArt.js';
 import { Participants } from './Participants.js';
 import { Icon } from './ArtDeco.js';
+import { visualForCocktail } from '../visual.js';
 
 const MODES: Array<{ id: SpinMode; label: string; hint: string }> = [
   { id: 'mix', label: 'Микс', hint: '50/50: половина классики, половина новинок от генератора' },
@@ -111,6 +113,9 @@ export function SpinView({ session, lastSpin, busy, onSpin, onMode, onStartVotin
             {pool.map((item, idx) => (
               <li key={item.key} className="pool-row">
                 <span className="pool-index">{String(idx + 1).padStart(2, '0')}</span>
+                <span className="pool-art" aria-hidden="true">
+                  <CocktailArt spec={visualForCocktail(item.cocktail)} className="pool-art-svg" />
+                </span>
                 <div className="pool-row-main">
                   <span className="pool-name">{item.cocktail.name}</span>
                   <span className="pool-sub">

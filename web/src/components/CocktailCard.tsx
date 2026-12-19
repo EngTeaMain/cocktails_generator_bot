@@ -1,5 +1,7 @@
 import { METHOD_LABELS, METHOD_STEPS, type Cocktail } from '../../../src/core/types.js';
 import { votesLabel } from '../format.js';
+import { visualForCocktail } from '../visual.js';
+import { CocktailArt } from './CocktailArt.js';
 import { Icon } from './ArtDeco.js';
 
 export interface CocktailCardProps {
@@ -82,6 +84,10 @@ export function CocktailCard({
           <span className="votes-pill">{votesLabel(votes)}</span>
         ) : null}
       </header>
+
+      <div className="cocktail-art" aria-hidden="true">
+        <CocktailArt spec={visualForCocktail(cocktail)} className="cocktail-art-svg" />
+      </div>
 
       <ul className="ingredients">
         {cocktail.ingredients.map((ing, idx) => (

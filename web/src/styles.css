@@ -578,6 +578,45 @@ h2 {
   max-width: 330px;
 }
 
+/* Витрина на главной: три коктейля в нишах */
+
+.home-shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.shelf-item {
+  position: relative;
+  height: 126px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(70% 78% at 50% 62%, rgba(211, 171, 115, 0.16) 0%, rgba(211, 171, 115, 0) 72%),
+    repeating-conic-gradient(from 246deg at 50% 118%, rgba(240, 214, 166, 0.05) 0deg 4deg, transparent 4deg 12deg),
+    linear-gradient(180deg, #1e140f 0%, #120c09 100%);
+  overflow: hidden;
+}
+
+.shelf-item::after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(211, 171, 115, 0.1);
+  pointer-events: none;
+}
+
+.shelf-art {
+  position: relative;
+  z-index: 1;
+  height: 108px;
+  width: auto;
+  filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.55));
+}
+
 .steps {
   display: flex;
   flex-direction: column;
@@ -853,6 +892,24 @@ h2 {
   color: var(--gold);
 }
 
+.pool-art {
+  flex-shrink: 0;
+  width: 40px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(211, 171, 115, 0.18);
+  background:
+    radial-gradient(70% 70% at 50% 62%, rgba(211, 171, 115, 0.18) 0%, rgba(211, 171, 115, 0) 72%),
+    linear-gradient(180deg, #1e140f 0%, #120c09 100%);
+  overflow: hidden;
+}
+
+.pool-art-svg {
+  height: 42px;
+  width: auto;
+}
+
 .pool-row-main {
   flex: 1;
   display: flex;
@@ -898,6 +955,55 @@ h2 {
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+
+/* Сцена с нарисованным коктейлем внутри карточки */
+
+.cocktail-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 156px;
+  border: 1px solid rgba(211, 171, 115, 0.16);
+  background:
+    radial-gradient(62% 78% at 50% 60%, rgba(211, 171, 115, 0.18) 0%, rgba(211, 171, 115, 0) 70%),
+    repeating-conic-gradient(from 246deg at 50% 116%, rgba(240, 214, 166, 0.055) 0deg 4deg, transparent 4deg 12deg),
+    linear-gradient(180deg, #211610 0%, #140d0a 100%);
+  overflow: hidden;
+}
+
+.cocktail-art::after {
+  content: '';
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  bottom: 20px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(240, 214, 166, 0.35), transparent);
+}
+
+.cocktail-art-svg {
+  position: relative;
+  z-index: 1;
+  height: 144px;
+  width: auto;
+  filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.55));
+}
+
+.result-card .cocktail-art,
+.cocktail.is-top .cocktail-art {
+  height: 180px;
+  border-color: rgba(240, 214, 166, 0.22);
+}
+
+.result-card .cocktail-art-svg,
+.cocktail.is-top .cocktail-art-svg {
+  height: 168px;
+}
+
+.cocktail.is-selected .cocktail-art {
+  border-color: rgba(240, 214, 166, 0.3);
 }
 
 .cocktail.is-selectable {
@@ -1426,6 +1532,36 @@ h2 {
   .invite-card .row.gap .btn,
   .results-actions .btn {
     width: 100%;
+  }
+
+  .home-shelf {
+    gap: 8px;
+  }
+
+  .shelf-item {
+    height: 112px;
+  }
+
+  .shelf-art {
+    height: 98px;
+  }
+
+  .cocktail-art {
+    height: 140px;
+  }
+
+  .cocktail-art-svg {
+    height: 128px;
+  }
+
+  .result-card .cocktail-art,
+  .cocktail.is-top .cocktail-art {
+    height: 164px;
+  }
+
+  .result-card .cocktail-art-svg,
+  .cocktail.is-top .cocktail-art-svg {
+    height: 152px;
   }
 }
 
