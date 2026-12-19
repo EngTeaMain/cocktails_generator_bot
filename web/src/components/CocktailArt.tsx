@@ -80,7 +80,7 @@ const GLASS: Record<GlassId, GlassGeometry> = {
     fillTop: 57,
     fillBottom: 199,
     surfaceRx: 40,
-    highlight: 'M 72 66 C 78 86 70 108 68 138 C 67 158 78 176 82 190',
+    highlight: 'M 65 62 C 72 80 83 87 85 97 C 87 109 71 120 70 140 C 70 161 86 174 88 188',
     shadowRx: 40,
     garnish: { x: 145, y: 42, rotate: 16 },
   },
